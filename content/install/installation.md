@@ -8,7 +8,7 @@ aliases = ["introduction/installation", "introduction/install/installation"]
 [extra]
 +++
 
-Baluard is in beta. The current release is 0.9.0: desktop apps for Linux, Windows, and macOS, Android on Google Play and F-Droid, and browser extensions for Chrome and Firefox.
+Baluard is in beta. The current release is 0.9.5: desktop apps for Linux, Windows, and macOS, Android on Google Play and F-Droid, and browser extensions for Chrome and Firefox.
 
 ## Debian and Ubuntu (APT)
 
