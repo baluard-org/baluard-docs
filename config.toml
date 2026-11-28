@@ -4,6 +4,7 @@ description = "Documentation for Baluard, the Git-native password manager."
 default_language = "en"
 compile_sass = false
 minify_html = false
+generate_sitemap = true
 build_search_index = true
 
 theme = "goyo"
