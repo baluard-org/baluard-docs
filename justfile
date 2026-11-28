@@ -25,6 +25,7 @@ deploy:
     touch public/.nojekyll
     cd public
     git init -q -b gh-pages
-    git add -A
+    # artifact ships everything zola built; global ignores eat sitemap.xml
+    git -c core.excludesFile=/dev/null add -A
     git commit -qm "Publish site build"
     git push -qf "$(git -C .. config remote.origin.url)" gh-pages
