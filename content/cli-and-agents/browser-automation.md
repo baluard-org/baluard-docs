@@ -77,6 +77,6 @@ The value stays out of the model context in both patterns. It can still land in 
 
 Both patterns use the standard approval flow. The desktop app shows a dialog. For headless use, run `baluard agent pending` and `baluard agent approve` in a second terminal. See [Approving requests](@/cli-and-agents/agentic-workflows.md#approving-requests-desktop-and-headless-cli) for the full flow and exit codes.
 
-One warning: `baluard agent auto-approve --yolo` removes the approval gate for every later request on this device. Do not use it for browser sessions on sites you do not control.
+One warning: `baluard agent auto-approve --on --yolo` removes the approval gate for every later request on this device. Do not use it for browser sessions on sites you do not control.
 
 These patterns need no MCP server and no plugin. Any agent that can run shell commands can use them.

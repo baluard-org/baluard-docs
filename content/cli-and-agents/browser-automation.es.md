@@ -77,6 +77,6 @@ El valor queda fuera del contexto del modelo en ambos patrones. Todavía puede l
 
 Ambos patrones usan el flujo de aprobación estándar. La app de escritorio muestra un diálogo. Para uso headless, corre `baluard agent pending` y `baluard agent approve` en una segunda terminal. Ver [Aprobar solicitudes](@/cli-and-agents/agentic-workflows.es.md#aprobar-solicitudes-escritorio-y-cli-headless) para el flujo completo y los códigos de salida.
 
-Una advertencia: `baluard agent auto-approve --yolo` elimina la puerta de aprobación para toda solicitud posterior en este dispositivo. No lo uses para sesiones de navegador en sitios que no controlas.
+Una advertencia: `baluard agent auto-approve --on --yolo` elimina la puerta de aprobación para toda solicitud posterior en este dispositivo. No lo uses para sesiones de navegador en sitios que no controlas.
 
 Estos patrones no necesitan un servidor MCP ni un plugin. Cualquier agente que pueda ejecutar comandos de shell puede usarlos.
