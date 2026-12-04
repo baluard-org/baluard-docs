@@ -46,6 +46,32 @@ baluard ssh install
 
 El agente responde en un socket llamado `baluard-agent.sock` junto al propio socket de Baluard. Las herramientas que leen `SSH_AUTH_SOCK`, git incluido, firman a través de Baluard cuando la variable apunta ahí.
 
+La ruta del agente en cada sistema, lista para copiar:
+
+| Sistema | Ruta del agente |
+| ------- | --------------- |
+| Linux   | `$XDG_RUNTIME_DIR/baluard/baluard-agent.sock` (normalmente `/run/user/1000/baluard/baluard-agent.sock`) |
+| macOS   | `~/Library/Application Support/baluard/baluard-agent.sock` |
+| Windows | `\\.\pipe\openssh-ssh-agent` |
+
+Linux:
+
+```
+$XDG_RUNTIME_DIR/baluard/baluard-agent.sock
+```
+
+macOS:
+
+```
+~/Library/Application Support/baluard/baluard-agent.sock
+```
+
+Windows (una tubería con nombre, no hay nada que configurar):
+
+```
+\\.\pipe\openssh-ssh-agent
+```
+
 En Linux:
 
 ```bash
