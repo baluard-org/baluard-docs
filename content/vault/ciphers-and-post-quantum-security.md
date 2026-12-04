@@ -29,22 +29,6 @@ Baluard addresses this with hybrid cryptography, combining a classical algorithm
 - **Updater verification (`Minisign` + `ML-DSA-87`):** Release checksums carry a detached `ML-DSA-87` signature sidecar alongside the `Ed25519` Minisign signature.
 - **Transport in transit:** Desktop HTTPS connections use `rustls` with `aws-lc-rs` (`prefer-post-quantum`), negotiating `X25519MLKEM768` with supporting providers such as GitHub and GitLab. CLI and `git2` HTTPS use OpenSSL 3.5 (`X25519MLKEM768`), and git over SSH inherits OpenSSH 10 defaults (`mlkem768x25519-sha256`).
 
-### Upgrade an existing vault
-
-Before rotating an older vault to the hybrid post-quantum epoch, update Baluard on every enrolled device so older clients are not locked out by the minimum-version floor. Then run:
-
-```bash
-baluard device pq-upgrade
-```
-
-If an enrolled device has not upgraded past the 14-day grace period and you want to exclude it during rotation, add `--remove-outdated`:
-
-```bash
-baluard device pq-upgrade --remove-outdated
-```
-
-Rotation re-wraps current vault material under the hybrid suite and stamps a signed minimum client version marker.
-
 ### Known limits and residual gaps
 
 - **Git history:** Classical wraps already committed to your git remote remain in history. Epoch rotation protects future wraps; it does not rewrite or scrub past commits.

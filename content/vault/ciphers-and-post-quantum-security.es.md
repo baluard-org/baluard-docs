@@ -29,22 +29,6 @@ Baluard responde con criptografía híbrida, combinando un algoritmo clásico y 
 - **Verificación del actualizador (`Minisign` + `ML-DSA-87`):** Las sumas de verificación de lanzamientos incluyen una firma `ML-DSA-87` separada junto a la firma `Ed25519` de Minisign.
 - **Protección en tránsito:** Las conexiones HTTPS de la app de escritorio usan `rustls` con `aws-lc-rs` (`prefer-post-quantum`) y negocian `X25519MLKEM768` con proveedores compatibles como GitHub y GitLab. El HTTPS del CLI y `git2` usa OpenSSL 3.5 (`X25519MLKEM768`), y git sobre SSH hereda los valores por defecto de OpenSSH 10 (`mlkem768x25519-sha256`).
 
-### Actualizar una bóveda existente
-
-Antes de rotar una bóveda antigua hacia la época post-cuántica híbrida, actualiza Baluard en todos tus dispositivos inscritos para que los clientes antiguos no queden fuera por el piso de versión mínima. Luego ejecuta:
-
-```bash
-baluard device pq-upgrade
-```
-
-Si un dispositivo inscrito superó el período de gracia de 14 días sin actualizarse y quieres excluirlo durante la rotación, agrega `--remove-outdated`:
-
-```bash
-baluard device pq-upgrade --remove-outdated
-```
-
-La rotación vuelve a envolver el material actual de la bóveda bajo la suite híbrida y sella un marcador firmado de versión mínima de cliente.
-
 ### Límites conocidos y brechas residuales
 
 - **Historial de git:** Los envoltorios clásicos ya confirmados en tu remoto git siguen en el historial. La rotación de época protege los envoltorios futuros; no reescribe ni limpia commits pasados.
