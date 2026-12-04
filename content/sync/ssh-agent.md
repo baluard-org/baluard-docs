@@ -46,6 +46,8 @@ baluard ssh install
 
 The agent answers on a socket named `baluard-agent.sock` next to Baluard's own socket. Tools that read `SSH_AUTH_SOCK`, git included, sign through Baluard once it points there.
 
+### Agent path on each system
+
 The agent path on each system, ready to copy:
 
 | System  | Agent path |
@@ -71,6 +73,10 @@ Windows (a named pipe, nothing to set):
 ```
 \\.\pipe\openssh-ssh-agent
 ```
+
+### Set it as an environment variable
+
+The `SSH_AUTH_SOCK` variable is what tools read. Add the line for your system to your shell:
 
 On Linux:
 
