@@ -74,6 +74,8 @@ Windows (una tubería con nombre, no hay nada que configurar):
 \\.\pipe\openssh-ssh-agent
 ```
 
+En Windows no hace falta ninguna variable de entorno. Dos cosas aún pueden estorbar: el servicio OpenSSH Authentication Agent debe estar deshabilitado, y Git para Windows necesita una línea de configuración. Ambas se explican en la sección [Windows](#windows) más abajo.
+
 ### Defínela como variable de entorno
 
 Las herramientas leen la variable `SSH_AUTH_SOCK`. Añade la línea de tu sistema a tu shell:
