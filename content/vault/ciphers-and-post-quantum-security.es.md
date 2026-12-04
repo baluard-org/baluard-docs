@@ -31,8 +31,7 @@ Baluard responde con criptografía híbrida, combinando un algoritmo clásico y 
 
 ### Límites conocidos y brechas residuales
 
-- **Historial de git:** Los envoltorios clásicos ya confirmados en tu remoto git siguen en el historial. La rotación de época protege los envoltorios futuros; no reescribe ni limpia commits pasados.
-- **Dispositivos pendientes y anclas TOFU:** Los dispositivos que aún no publican claves `ML-DSA-65`, así como las anclas iniciales de confianza al primer uso en la inscripción, siguen siendo solo `Ed25519` hasta que se re-atestigüen.
+- **Anclas TOFU de inscripción:** Las anclas iniciales de confianza al primer uso en la inscripción siguen siendo solo `Ed25519` hasta que se re-atestigüen.
 - **Almacenes por hardware:** Los chips TPM y Secure Enclave aún no pueden almacenar claves `ML-KEM`, por lo que los dispositivos sellados por hardware permanecen clásicos para sellar y firmar hasta que exista soporte de plataforma.
 - **Llaves de acceso:** Las passkeys WebAuthn usan `ES256` (`P-256`) al ritmo del ecosistema FIDO y W3C.
 - **Madurez de librerías:** Las implementaciones Rust de `ml-dsa` y `ml-kem` son más recientes que las primitivas clásicas; la construcción híbrida asegura que una falla en una mitad no rompa todo el envoltorio ni la firma.

@@ -31,8 +31,7 @@ Baluard addresses this with hybrid cryptography, combining a classical algorithm
 
 ### Known limits and residual gaps
 
-- **Git history:** Classical wraps already committed to your git remote remain in history. Epoch rotation protects future wraps; it does not rewrite or scrub past commits.
-- **Pending devices and TOFU anchors:** Devices that have not yet published `ML-DSA-65` keys, as well as initial trust-on-first-use enrollment anchors, remain `Ed25519`-only until re-attested.
+- **TOFU enrollment anchors:** Initial trust-on-first-use enrollment anchors remain `Ed25519`-only until re-attested.
 - **Hardware keystores:** Platform TPM and Secure Enclave chips cannot store `ML-KEM` keys yet, so hardware-sealed devices remain classical for sealing and signing until platform support arrives.
 - **Passkeys:** WebAuthn passkeys use `ES256` (`P-256`) at the pace of the FIDO and W3C ecosystem.
 - **Crate maturity:** The Rust `ml-dsa` and `ml-kem` implementations are newer than classical primitives; hybrid constructions ensure a flaw in one half does not break the whole wrap or signature.
