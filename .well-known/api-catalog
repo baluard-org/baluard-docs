@@ -1,0 +1,49 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://docs.baluard.app/",
+      "item": [
+        {
+          "href": "https://docs.baluard.app/.well-known/api-catalog",
+          "rel": "self",
+          "type": "application/linkset+json"
+        },
+        {
+          "href": "https://docs.baluard.app/cli-and-agents/mcp-server/",
+          "rel": "service-doc",
+          "title": "MCP server (baluard mcp)",
+          "type": "text/html"
+        },
+        {
+          "href": "https://docs.baluard.app/cli-and-agents/cli-reference/",
+          "rel": "service-doc",
+          "title": "Everyday CLI vault reference",
+          "type": "text/html"
+        },
+        {
+          "href": "https://docs.baluard.app/cli-and-agents/agentic-workflows/",
+          "rel": "service-doc",
+          "title": "Agentic workflows with the CLI",
+          "type": "text/html"
+        },
+        {
+          "href": "https://docs.baluard.app/cli-and-agents/browser-automation/",
+          "rel": "service-doc",
+          "title": "Browser automation with secrets",
+          "type": "text/html"
+        },
+        {
+          "href": "https://docs.baluard.app/llms.txt",
+          "rel": "describedby",
+          "title": "llms.txt index",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://docs.baluard.app/sitemap.xml",
+          "rel": "sitemap",
+          "type": "application/xml"
+        }
+      ]
+    }
+  ]
+}
