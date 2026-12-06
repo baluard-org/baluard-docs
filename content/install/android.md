@@ -21,8 +21,8 @@ You can install the Android app from any of three sources:
 
 On first launch, you can create a new vault or bring an existing one onto your phone:
 
-- **Git provider:** Sign in to GitHub, GitLab, or Codeberg to clone your existing vault repository, then enroll the phone with your master password or 24-word recovery phrase.
-- **Folder sync or peer-to-peer:** Pair with a synced folder on your device (see [Folder sync](@/sync/folder-sync.md)) or sync directly with your desktop over [Peer-to-peer sync](@/sync/peer-to-peer-sync.md).
+- **Online vault (GitHub, GitLab, or Codeberg):** Sign in to your provider to clone your vault, enter your master password, and tap **Ask another device to approve** to finish enrollment from an already-enrolled desktop or phone (no 24-word phrase needed). If no other device is nearby, expand the 24-word recovery phrase fallback instead.
+- **More options (folder sync, peer-to-peer, or recovery):** Tap **More options** on the welcome screen to pair with a synced folder ([Folder sync](@/sync/folder-sync.md)), sync directly with your desktop ([Peer-to-peer sync](@/sync/peer-to-peer-sync.md)), or recover with a 24-word recovery kit.
 - **Biometric unlock:** After unlocking with your master password, Baluard offers to enable biometric quick unlock so autofill and daily unlocks use your fingerprint or face instead of running the full password derivation every time.
 
 ## Set up Android Autofill

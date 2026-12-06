@@ -11,7 +11,7 @@ Your vault already syncs to your git repository or synced folder, but keeping an
 
 ## Export formats
 
-Open **Settings -> Data Import / Export** and choose one of three options under **Export Vault Data**:
+Open **Settings -> Backup & Data** and choose one of three options under **Export Vault Data**:
 
 - **Encrypted backup (`.bldbak`):** Password-protected archive of your vault. Baluard generates or lets you set a dedicated backup passphrase. This passphrase is the only way to open the `.bldbak` file (it is separate from your master password and Baluard never stores it).
 - **Baluard backup (JSON):** Plaintext export of everything in your vault for full backup or moving between devices.
@@ -23,7 +23,7 @@ Open **Settings -> Data Import / Export** and choose one of three options under 
 2. Save or write down the backup passphrase somewhere safe (for example, alongside your [24-word recovery phrase](@/vault/recovery-phrase.md)).
 3. Confirm **I saved this passphrase somewhere safe** and save the `.bldbak` file to your offline drive or backup location.
 
-If you ever need to restore from an encrypted backup, open **Settings -> Data Import / Export**, choose **Encrypted backup (`.bldbak`)** as the import source, and enter the backup passphrase you saved when creating it.
+If you ever need to restore from an encrypted backup, open **Settings -> Backup & Data**, choose **Encrypted backup (`.bldbak`)** as the import source, and enter the backup passphrase you saved when creating it.
 
 ## Plaintext exports (JSON and CSV)
 

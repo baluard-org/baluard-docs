@@ -13,7 +13,7 @@ By default, Baluard locks your vault behind your master password alone. You can 
 
 **Quick Unlock** stores an unlock secret in your operating system's keychain, protected by your device's biometrics or OS unlock.
 
-- **Turn it on:** Open **Settings -> General & Security** and enable **Quick Unlock**.
+- **Turn it on:** Open **Settings -> General & Security** (under **Security & Privacy**) and enable **Quick Unlock**. Developer and system compatibility toggles (such as SSH agent settings) are tucked under **Advanced options** at the bottom of that tab.
 - **Linux note:** Quick Unlock requires a system Secret Service keyring (such as GNOME Keyring or KWallet). If it is missing, Baluard displays the install command for your distribution.
 - **Shared-device warning:** Anyone whose biometrics are enrolled on the device, or who can unlock your OS user session, can open the vault when Quick Unlock is on.
 

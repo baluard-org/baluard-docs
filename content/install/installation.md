@@ -8,7 +8,16 @@ aliases = ["introduction/installation", "introduction/install/installation"]
 [extra]
 +++
 
-Baluard is in beta. The current release is 0.9.5: desktop apps for Linux, Windows, and macOS, Android on Google Play and F-Droid, and browser extensions for Chrome and Firefox.
+Baluard is in active beta across desktop (Linux, Windows, and macOS), Android (Google Play and F-Droid), and browser extensions (Chrome and Firefox). See the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest) for the latest release.
+
+## First launch
+
+When you open Baluard for the first time, choose one of two paths:
+
+- **Create a new vault:** Pick a master password, save your [24-word recovery phrase](@/vault/recovery-phrase.md) offline, and optionally connect online sync (GitHub, GitLab, or Codeberg) so your vault stays backed up.
+- **Open an online vault:** Sign in to your provider, pick your vault, and approve the new computer from an already-enrolled device (or use your 24-word phrase if no other device is nearby). See [Device management](@/vault/device-management.md).
+
+Under **More options**, you can also open a vault folder already on disk or recover a vault with your 24-word phrase.
 
 ## Debian and Ubuntu (APT)
 

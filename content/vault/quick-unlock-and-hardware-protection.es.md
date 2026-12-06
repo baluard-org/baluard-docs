@@ -13,7 +13,7 @@ Por defecto, Baluard protege tu bóveda solo con tu contraseña maestra. Puedes 
 
 El **Desbloqueo rápido** guarda el secreto de desbloqueo en el llavero de tu sistema operativo, protegido por biometría o el desbloqueo del equipo.
 
-- **Cómo activarlo:** Abre **Ajustes -> General y seguridad** y activa **Desbloqueo rápido**.
+- **Cómo activarlo:** Abre **Ajustes -> General y seguridad** (en la sección **Seguridad y privacidad**) y activa **Desbloqueo rápido**. Las opciones técnicas y de compatibilidad del sistema (como el agente SSH) están agrupadas en **Opciones avanzadas** al final de esa pestaña.
 - **Nota en Linux:** El desbloqueo rápido necesita un servicio de llavero del sistema (Secret Service, como GNOME Keyring o KWallet). Si falta, Baluard muestra el comando para instalarlo.
 - **Aviso en equipos compartidos:** Cualquier persona con su biometría registrada en el equipo, o que pueda desbloquear tu sesión del sistema, podrá abrir la bóveda mientras el desbloqueo rápido esté activo.
 

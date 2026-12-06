@@ -17,7 +17,7 @@ Forgot your master password? Your 24-word recovery phrase opens the vault again 
 
 ## In the desktop app
 
-1. On the unlock screen, choose **Forgot your master password?** — the welcome screen has the same entry under **Recover a vault with your phrase**.
+1. On the unlock screen, choose **Forgot your master password?** (on the welcome screen, expand **More options** and choose **Recover a vault with your phrase**).
 2. Pick your vault from the list. If the list is empty, add the vault folder first; the screen offers the folder picker.
 3. Type the 24 words.
 4. Choose a new master password and name the device.
@@ -25,7 +25,7 @@ Forgot your master password? Your 24-word recovery phrase opens the vault again 
 
 ## In the mobile app
 
-From the welcome screen, tap **Recover with a recovery kit**, pick the vault folder, enter your 24 words, and set the new password.
+From the welcome screen, tap **More options** and choose **Recover with a recovery kit**, pick the vault folder, enter your 24 words, and set the new password.
 
 ## From the command line
 

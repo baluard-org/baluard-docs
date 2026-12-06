@@ -11,7 +11,7 @@ Tu bóveda ya sincroniza con tu repositorio git o carpeta compartida, pero guard
 
 ## Formatos de exportación
 
-Abre **Ajustes -> Importación / exportación de datos** y elige una de las tres opciones en **Exportar datos de la bóveda**:
+Abre **Ajustes -> Respaldo y datos** y elige una de las tres opciones en **Exportar datos de la bóveda**:
 
 - **Copia cifrada (`.bldbak`):** Archivo protegido con contraseña de tu bóveda. Baluard genera o te deja elegir una frase de contraseña dedicada para la copia. Esta frase es la única forma de abrir el archivo `.bldbak` (es independiente de tu contraseña maestra y Baluard nunca la guarda).
 - **Copia de Baluard (JSON):** Exportación en texto plano de toda tu bóveda para respaldo completo o cambio de dispositivo.
@@ -23,7 +23,7 @@ Abre **Ajustes -> Importación / exportación de datos** y elige una de las tres
 2. Guarda o anota la frase de contraseña de la copia en un lugar seguro (por ejemplo, junto a tu [frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md)).
 3. Marca **He guardado esta frase en un lugar seguro** y guarda el archivo `.bldbak` en tu unidad sin conexión o ubicación de respaldo.
 
-Si alguna vez necesitas restaurar desde una copia cifrada, abre **Ajustes -> Importación / exportación de datos**, elige **Copia cifrada (`.bldbak`)** como origen de importación e ingresa la frase de contraseña que guardaste al crearla.
+Si alguna vez necesitas restaurar desde una copia cifrada, abre **Ajustes -> Respaldo y datos**, elige **Copia cifrada (`.bldbak`)** como origen de importación e ingresa la frase de contraseña que guardaste al crearla.
 
 ## Exportaciones en texto plano (JSON y CSV)
 

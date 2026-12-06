@@ -8,7 +8,16 @@ aliases = ["es/introduction/installation", "es/introduction/install/installation
 [extra]
 +++
 
-Baluard está en beta. La versión actual es la 0.9.5: aplicaciones de escritorio para Linux, Windows y macOS, Android en Google Play y F-Droid, y extensiones de navegador para Chrome y Firefox.
+Baluard está en beta activa en escritorio (Linux, Windows y macOS), Android (Google Play y F-Droid) y extensiones de navegador (Chrome y Firefox). Consulta la [página de lanzamientos en GitHub](https://github.com/baluard-org/baluard/releases/latest) para ver la última versión.
+
+## Primer inicio
+
+Al abrir Baluard por primera vez, elige uno de dos caminos:
+
+- **Crear una bóveda nueva:** Elige una contraseña maestra, guarda tu [frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md) sin conexión y, si quieres, conecta la sincronización en línea (GitHub, GitLab o Codeberg) para mantener tu bóveda respaldada.
+- **Abrir una bóveda en línea:** Inicia sesión en tu proveedor, elige tu bóveda y aprueba la computadora nueva desde un dispositivo ya inscrito (o usa tu frase de 24 palabras si no tienes otro dispositivo cerca). Consulta [Gestión de dispositivos](@/vault/device-management.es.md).
+
+En **Más opciones**, también puedes abrir una carpeta de bóveda que ya esté en tu disco o recuperar una bóveda con tu frase de 24 palabras.
 
 ## Debian y Ubuntu (APT)
 

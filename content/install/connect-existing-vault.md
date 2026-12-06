@@ -8,7 +8,7 @@ aliases = ["introduction/connect-existing-vault", "introduction/install/connect-
 [extra]
 +++
 
-This page walks the first run of the `baluard` CLI on a new machine against a vault that already exists on a git provider. You need three things before you start: the CLI installed, your master password, and the 24-word recovery phrase of the vault. The recovery phrase is required because a new machine has no key in the vault yet, and the master password alone cannot add one. This is the second factor for disaster recovery.
+This page walks the first run of the `baluard` CLI on a new machine against a vault that already exists on a git provider. Note: if you use the desktop or mobile app, you can approve a new device from an already-enrolled device without typing your 24-word phrase (see [Device management](@/vault/device-management.md)). For the CLI, you need three things before you start: the CLI installed, your master password, and the 24-word recovery phrase of the vault.
 
 ## Start the daemon
 
@@ -58,7 +58,7 @@ The clone lands under `~/.local/share/baluard/vaults/` with a local name, the sl
 A fresh clone has no key for this machine, so it cannot unlock yet. Enroll it with the recovery phrase:
 
 ```bash
-baluard device enroll-with-phrase --vault baluard-vault
+baluard devices enroll-with-phrase --vault baluard-vault
 ```
 
 Enter the 24 words when asked, then confirm, then enter the master password. Enrollment writes a new device key and seals it with your master password. The vault on your other devices is not touched, and nothing replaces their keys.

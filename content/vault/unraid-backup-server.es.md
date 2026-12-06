@@ -72,7 +72,7 @@ La retención conserva los N snapshots más nuevos por bóveda, 5 por defecto, c
 
 **Desde un zip:** descomprime en cualquier máquina y abre la carpeta con Baluard (`baluard open <carpeta>`, o desde la app de escritorio). El zip lleva el historial git de la bóveda, así que no se pierde nada.
 
-**Desde un `.bldbak`:** impórtalo desde **Settings -> Data Import / Export** en la app de escritorio con la backup passphrase, igual que cualquier respaldo cifrado.
+**Desde un `.bldbak`:** impórtalo desde **Ajustes -> Respaldo y datos** en la app de escritorio con la backup passphrase, igual que cualquier respaldo cifrado.
 
 **Desde un export JSON:** impórtalo igual. Contiene entradas legibles, así que trata el archivo como sensible mientras exista.
 

@@ -17,7 +17,7 @@ template = "page.html"
 
 ## En la app de escritorio
 
-1. En la pantalla de desbloqueo, elige **¿Olvidaste tu contraseña maestra?** — la pantalla de bienvenida tiene la misma entrada bajo **Recuperar una bóveda con tu frase**.
+1. En la pantalla de desbloqueo, elige **¿Olvidaste tu contraseña maestra?** (en la pantalla de bienvenida, despliega **Más opciones** y elige **Recuperar una bóveda con tu frase**).
 2. Elige tu bóveda de la lista. Si la lista está vacía, añade primero la carpeta de la bóveda; la pantalla ofrece el selector de carpetas.
 3. Escribe las 24 palabras.
 4. Elige una nueva contraseña maestra y ponle nombre al dispositivo.
@@ -25,7 +25,7 @@ template = "page.html"
 
 ## En la app móvil
 
-Desde la pantalla de bienvenida, toca **Recuperar con un kit de recuperación**, elige la carpeta de la bóveda, escribe tus 24 palabras y define la nueva contraseña.
+Desde la pantalla de bienvenida, toca **Más opciones** y elige **Recuperar con un kit de recuperación**, elige la carpeta de la bóveda, escribe tus 24 palabras y define la nueva contraseña.
 
 ## Desde la línea de comandos
 

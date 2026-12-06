@@ -8,7 +8,7 @@ aliases = ["es/introduction/connect-existing-vault", "es/introduction/install/co
 [extra]
 +++
 
-Esta página recorre la primera vez con la CLI de `baluard` en una máquina nueva contra una bóveda que ya vive en un proveedor git. Necesitas tres cosas antes de empezar: la CLI instalada, tu contraseña maestra y la frase de recuperación de 24 palabras de la bóveda. La frase es necesaria porque una máquina nueva todavía no tiene clave en la bóveda, y la contraseña maestra sola no puede agregar una. Es el segundo factor para la recuperación ante desastres.
+Esta página recorre la primera vez con la CLI de `baluard` en una máquina nueva contra una bóveda que ya vive en un proveedor git. Nota: si usas la app de escritorio o móvil, puedes aprobar un dispositivo nuevo desde otro dispositivo ya inscrito sin escribir tus 24 palabras (consulta [Gestión de dispositivos](@/vault/device-management.es.md)). Para la CLI necesitas tres cosas antes de empezar: la CLI instalada, tu contraseña maestra y la frase de recuperación de 24 palabras de la bóveda.
 
 ## Arranca el daemon
 
@@ -58,7 +58,7 @@ El clon aterriza en `~/.local/share/baluard/vaults/` con un nombre local, el slu
 Un clon fresco no tiene clave para esta máquina, así que todavía no puede desbloquear. Inscríbela con la frase de recuperación:
 
 ```bash
-baluard device enroll-with-phrase --vault baluard-vault
+baluard devices enroll-with-phrase --vault baluard-vault
 ```
 
 Escribe las 24 palabras cuando las pida, confirma, y escribe la contraseña maestra. La inscripción escribe una nueva clave de dispositivo y la sella con tu contraseña maestra. La bóveda en tus otros dispositivos no se toca, y nada reemplaza sus claves.

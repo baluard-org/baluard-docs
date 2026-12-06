@@ -21,8 +21,8 @@ Puedes instalar la app de Android desde cualquiera de estas tres fuentes:
 
 Al abrir la app por primera vez, puedes crear una bóveda nueva o traer una existente a tu teléfono:
 
-- **Proveedor git:** Inicia sesión en GitHub, GitLab o Codeberg para clonar el repositorio de tu bóveda y vincula el teléfono con tu contraseña maestra o tu frase de recuperación de 24 palabras.
-- **Sincronización por carpeta o entre dispositivos:** Empareja con una carpeta sincronizada en tu dispositivo (consulta [Sincronización con una carpeta](@/sync/folder-sync.es.md)) o sincroniza directo con tu computadora por [Sincronización entre pares](@/sync/peer-to-peer-sync.es.md).
+- **Bóveda en línea (GitHub, GitLab o Codeberg):** Inicia sesión en tu proveedor para clonar tu bóveda, ingresa tu contraseña maestra y toca **Pedir aprobación a otro dispositivo** para completar la inscripción desde una computadora o teléfono ya inscrito (sin necesidad de las 24 palabras). Si no tienes otro dispositivo cerca, despliega la opción alternativa con la frase de recuperación de 24 palabras.
+- **Más opciones (carpeta sincronizada, entre dispositivos o recuperación):** Toca **Más opciones** en la pantalla de bienvenida para emparejar con una carpeta sincronizada ([Sincronización con una carpeta](@/sync/folder-sync.es.md)), sincronizar directo con tu computadora ([Sincronización entre pares](@/sync/peer-to-peer-sync.es.md)) o recuperar con un kit de 24 palabras.
 - **Desbloqueo biométrico:** Después de desbloquear con tu contraseña maestra, Baluard ofrece activar el desbloqueo rápido biométrico para que el autocompletado y los desbloqueos diarios usen tu huella o rostro sin recalcular la derivación completa de la contraseña cada vez.
 
 ## Configurar el autocompletado en Android

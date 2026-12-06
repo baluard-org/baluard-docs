@@ -1,19 +1,26 @@
 +++
 title = "Introducción"
 template = "section.html"
-description = "Qué es Baluard y cómo encajan las piezas."
+description = "Qué es Baluard y cómo empezar."
 aliases = ["es/introduction", "es/introduction/"]
 +++
 
-Baluard es un gestor de contraseñas git-nativo. Tu bóveda es una carpeta de archivos cifrados con AES-256-GCM que vive en tus dispositivos, y su historial se guarda como un repositorio git en el almacenamiento que elijas: un repositorio privado de GitHub o GitLab, tu propio servidor, o una unidad USB. No hay cuenta de Baluard, ni servidor central, ni telemetría.
+Baluard guarda tus contraseñas, claves de acceso y notas privadas cifradas en tus propios dispositivos. No hay cuenta de Baluard, ni servidor central, ni rastreo. Tu bóveda se sincroniza a través del almacenamiento que elijas, como un repositorio privado de GitHub o GitLab, una carpeta sincronizada o directamente entre tus dispositivos.
 
-Empieza aquí:
+## Empieza aquí
 
-1. [Instalación](@/install/installation.es.md): paquetes para Debian, Ubuntu y Fedora, o descargas directas.
-2. [Elegir un proveedor de Git](@/sync/git-providers.es.md): GitHub, GitLab, Codeberg o tu propio servidor; límites de tamaño, pros y contras.
-3. [Sincronizar tu bóveda](@/sync/syncing-your-vault.es.md): cómo funciona la sincronización git y qué puede ver tu proveedor.
-4. [Adjuntos](@/vault/attachments.es.md): el límite de 2 MB por archivo y cómo funciona liberar espacio.
-5. [Tu frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md): por qué es tu red de seguridad en caso de catástrofe y cómo guardarla para siempre.
-6. [Autenticación de dos factores (2FA) y tu proveedor de Git](@/sync/provider-2fa.es.md): por qué la 2FA va en GitHub, GitLab o Codeberg y no dentro de tu bóveda.
+1. [Instalación](@/install/installation.es.md): instala Baluard en Windows, macOS, Linux o Android.
+2. [Extensión del navegador](@/vault/browser-extension.es.md): rellena accesos y códigos de verificación en Chrome o Firefox, junto con la app de escritorio o en un equipo prestado.
+3. [Gestión de dispositivos](@/vault/device-management.es.md): agrega una computadora o teléfono nuevo aprobándolo desde un dispositivo existente, o revoca uno perdido.
+4. [Sincronizar tu bóveda](@/sync/syncing-your-vault.es.md): cómo funciona la sincronización entre dispositivos y qué puede ver tu proveedor.
+5. [Herramientas diarias de la bóveda](@/vault/everyday-vault-tools.es.md): cambia entre bóvedas, genera contraseñas seguras y ejecuta una revisión de seguridad.
+6. [Tu frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md): tu red de seguridad de emergencia si pierdes todos tus dispositivos u olvidas tu contraseña maestra.
 
-La [página del proyecto](https://baluard.app) cubre la arquitectura y el modelo de seguridad en profundidad, incluido el [documento de seguridad](https://baluard.app/security/). ¿No conoces git? La explicación [What the Git?](https://baluard.app/what-the-git/) cubre todo lo que necesita quien tiene una bóveda en cinco minutos.
+## Usuarios avanzados y desarrolladores
+
+1. [CLI y Agentes](@/cli-and-agents/_index.es.md): administra tu bóveda desde la terminal y deja que agentes de IA usen secretos sin leerlos.
+2. [Elegir un proveedor de Git](@/sync/git-providers.es.md): compara GitHub, GitLab, Codeberg y servidores Git propios.
+3. [El agente SSH](@/sync/ssh-agent.es.md): firma commits y autentícate con claves SSH guardadas en tu bóveda.
+4. [Cifrados y seguridad poscuántica](@/vault/ciphers-and-post-quantum-security.es.md): algoritmos de cifrado y detalles de seguridad.
+
+La [página del proyecto](https://baluard.app) cubre la arquitectura y el [documento de seguridad](https://baluard.app/security/). ¿No conoces Git? [What the Git?](https://baluard.app/what-the-git/) explica lo básico en cinco minutos.

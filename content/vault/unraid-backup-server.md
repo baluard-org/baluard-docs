@@ -72,7 +72,7 @@ Retention keeps the newest N snapshots per vault, 5 by default, configurable wit
 
 **From a zip:** unzip it on any machine and open the folder with Baluard (`baluard open <folder>`, or through the desktop app). The zip carries the vault's git history, so nothing is lost.
 
-**From a `.bldbak`:** import it through **Settings -> Data Import / Export** in the desktop app with the backup passphrase, exactly like any other encrypted backup.
+**From a `.bldbak`:** import it through **Settings -> Backup & Data** in the desktop app with the backup passphrase, exactly like any other encrypted backup.
 
 **From a JSON export:** import it the same way. It contains readable entries, so treat the file as sensitive while it exists.
 

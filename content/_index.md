@@ -1,19 +1,26 @@
 +++
 title = "Introduction"
 template = "section.html"
-description = "What Baluard is and how the pieces fit together."
+description = "What Baluard is and how to get started."
 aliases = ["introduction", "introduction/"]
 +++
 
-Baluard is a Git-native password manager. Your vault is a folder of AES-256-GCM encrypted files that lives on your devices, and its history is kept as a git repository on storage you choose: a private GitHub or GitLab repo, your own server, or a USB drive. There is no Baluard account, no central server, and no telemetry.
+Baluard keeps your passwords, passkeys, and private notes encrypted on your own devices. There is no Baluard account, no central server, and no tracking. Your vault syncs through storage you choose, such as a private GitHub or GitLab repository, a synced folder, or directly between your devices.
 
-Start here:
+## Start here
 
-1. [Installation](@/install/installation.md): packages for Debian, Ubuntu, and Fedora, or direct downloads.
-2. [Choosing a git provider](@/sync/git-providers.md): GitHub, GitLab, Codeberg, or your own server; size limits, pros, and cons.
-3. [Syncing your vault](@/sync/syncing-your-vault.md): how git sync works and what your provider can see.
-4. [Attachments](@/vault/attachments.md): the 2 MB per-file limit and how reclaiming space works.
-5. [Your 24-word recovery phrase](@/vault/recovery-phrase.md): why it is your safety net in case of catastrophe and how to store it forever.
-6. [Two-factor authentication (2FA) and your git provider](@/sync/provider-2fa.md): why 2FA lives on GitHub, GitLab, or Codeberg instead of inside your vault.
+1. [Installation](@/install/installation.md): install Baluard on Windows, macOS, Linux, or Android.
+2. [Browser extension](@/vault/browser-extension.md): autofill logins and verification codes in Chrome or Firefox, either with the desktop app or on a borrowed computer.
+3. [Device management](@/vault/device-management.md): add a new computer or phone by approving it from an existing device, or revoke a lost one.
+4. [Syncing your vault](@/sync/syncing-your-vault.md): how syncing works across your devices and what your storage host can see.
+5. [Everyday vault tools](@/vault/everyday-vault-tools.md): switch between vaults, generate strong passwords, and run a security check.
+6. [Your 24-word recovery phrase](@/vault/recovery-phrase.md): your emergency safety net if you lose all your devices or forget your master password.
 
-The [project homepage](https://baluard.app) covers the architecture and the security model in depth, including the [security white paper](https://baluard.app/security/). Not familiar with git? The [What the Git?](https://baluard.app/what-the-git/) explainer covers everything a vault owner needs in five minutes.
+## Power users and developers
+
+1. [CLI & Agents](@/cli-and-agents/_index.md): manage your vault from the terminal and let AI coding tools use secrets without reading them.
+2. [Choosing a git provider](@/sync/git-providers.md): compare GitHub, GitLab, Codeberg, and self-hosted Git servers.
+3. [The SSH agent](@/sync/ssh-agent.md): sign commits and authenticate with SSH keys stored in your vault.
+4. [Ciphers and post-quantum security](@/vault/ciphers-and-post-quantum-security.md): encryption algorithms and security details.
+
+The [project homepage](https://baluard.app) covers the architecture and the [security white paper](https://baluard.app/security/). New to Git? [What the Git?](https://baluard.app/what-the-git/) explains the basics in five minutes.
