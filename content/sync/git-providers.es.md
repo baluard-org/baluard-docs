@@ -18,7 +18,7 @@ Tu proveedor solo ve texto cifrado, así que ninguno de los límites siguientes 
 |-----------|--------------------------------------|-------|--------------|
 | GitHub | Sin límite obligatorio en el repositorio; archivos individuales bloqueados por encima de 100 MB, 2 GB por push | Gratis | No |
 | GitLab.com | 10 GiB por proyecto en el nivel gratuito, repositorio más LFS | Gratis | Sí (self-managed) |
-| Bitbucket Cloud | 1 GB de almacenamiento total por espacio en el nivel gratuito; límite rígido de 4 GB por repo | Gratis (hasta 5 usuarios) | No |
+| Bitbucket Cloud | 1 GB de almacenamiento total por espacio en el nivel gratuito; límite rígido de 4 GB por repo en planes de pago | Gratis (hasta 5 usuarios) | No |
 | Codeberg | 100 MiB en total para repositorios privados; 750 MiB de almacenamiento git en los demás casos | Gratis, financiado por donaciones | Sí (Forgejo) |
 | Tu propio servidor | Tu disco | Ninguno | Lo es |
 | Unidad USB, o sin sincronización | Tu disco | Ninguno | No aplica |
@@ -84,12 +84,13 @@ Bitbucket Cloud usa inicio de sesión OAuth 2.0 en el navegador en escritorio, m
 Pros:
 
 - Repositorios privados gratis en Atlassian Cloud para hasta 5 usuarios.
-- Inicio de sesión OAuth 2.0 en el navegador con renovación automática de tokens, más tokens API de Atlassian (`email:token`) si prefieres credenciales manuales.
+- Inicio de sesión OAuth 2.0 en el navegador (mediante `localhost:17991`) con renovación automática de tokens, más tokens API de Atlassian (`email:token`) si prefieres credenciales manuales.
 - Encaja bien si ya trabajas dentro de un espacio de Atlassian.
 
 Contras:
 
 - Los espacios gratuitos comparten un límite total de 1 GB (con un límite rígido de 4 GB por repositorio en planes de pago).
+- La gestión de colaboradores por nombre de usuario aún no está soportada.
 - Servicio propietario de Atlassian, sin equivalente autoalojado de Bitbucket Cloud para este flujo.
 - Los tokens de acceso caducan a las dos horas; Baluard los renueva automáticamente.
 

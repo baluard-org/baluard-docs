@@ -18,7 +18,7 @@ Your provider only ever sees ciphertext, so none of the limits below expose anyt
 |----------|------------------------|------|-----------|
 | GitHub | No enforced repo cap; single files blocked over 100 MB, 2 GB per push | Free | No |
 | GitLab.com | 10 GiB per project on the free tier, repository plus LFS | Free | Yes (self-managed) |
-| Bitbucket Cloud | 1 GB total workspace storage on the free tier; 4 GB hard repo cap | Free (up to 5 users) | No |
+| Bitbucket Cloud | 1 GB total workspace storage on the free tier; 4 GB hard repo cap on paid plans | Free (up to 5 users) | No |
 | Codeberg | 100 MiB total for private repos; 750 MiB git storage otherwise | Free, donation-funded | Yes (Forgejo) |
 | Your own server | Your disk | None | It is one |
 | USB drive, or no sync | Your disk | None | Not applicable |
@@ -84,12 +84,13 @@ Bitbucket Cloud uses OAuth 2.0 browser sign-in on desktop, mobile, and CLI, and 
 Pros:
 
 - Free private repositories on Atlassian Cloud for up to 5 users.
-- Browser OAuth 2.0 sign-in with automatic token refresh, plus scoped Atlassian API tokens (`email:token`) when you prefer manual credentials.
+- Browser OAuth 2.0 sign-in (via `localhost:17991`) with automatic token refresh, plus scoped Atlassian API tokens (`email:token`) when you prefer manual credentials.
 - Fits teams already inside an Atlassian workspace.
 
 Cons:
 
 - Free workspaces share a 1 GB total storage cap (with a 4 GB hard limit per repository on paid plans).
+- Collaborator management by username is not supported yet.
 - Proprietary service owned by Atlassian, with no self-hosted Bitbucket Cloud equivalent for this flow.
 - Access tokens expire after two hours; Baluard refreshes them automatically.
 
