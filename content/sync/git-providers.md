@@ -1,6 +1,6 @@
 +++
 title = "Choosing a git provider"
-description = "Where a Baluard vault can live: GitHub, GitLab, Codeberg, your own server, or none. Size limits, pros, and cons."
+description = "Where a Baluard vault can live: GitHub, GitLab, Bitbucket, Codeberg, your own server, or none. Size limits, pros, and cons."
 weight = 5
 template = "page.html"
 aliases = ["introduction/git-providers", "introduction/sync/git-providers"]
@@ -8,7 +8,7 @@ aliases = ["introduction/git-providers", "introduction/sync/git-providers"]
 [extra]
 +++
 
-A Baluard vault is a git repository, and sync sends that repository to a host of your choice. Every host has its own rules about how much you can store. This page compares the three providers Baluard connects to out of the box, plus the options that need no account at all.
+A Baluard vault is a git repository, and sync sends that repository to a host of your choice. Every host has its own rules about how much you can store. This page compares the four providers Baluard connects to out of the box, plus the options that need no account at all.
 
 Your provider only ever sees ciphertext, so none of the limits below expose anything you store. The trade-offs are about quotas, account security, and ownership. What your provider can see is covered in [Syncing your vault](@/sync/syncing-your-vault.md#what-your-provider-can-see).
 
@@ -18,6 +18,7 @@ Your provider only ever sees ciphertext, so none of the limits below expose anyt
 |----------|------------------------|------|-----------|
 | GitHub | No enforced repo cap; single files blocked over 100 MB, 2 GB per push | Free | No |
 | GitLab.com | 10 GiB per project on the free tier, repository plus LFS | Free | Yes (self-managed) |
+| Bitbucket Cloud | 1 GB total workspace storage on the free tier; 4 GB hard repo cap | Free (up to 5 users) | No |
 | Codeberg | 100 MiB total for private repos; 750 MiB git storage otherwise | Free, donation-funded | Yes (Forgejo) |
 | Your own server | Your disk | None | It is one |
 | USB drive, or no sync | Your disk | None | Not applicable |
@@ -75,6 +76,24 @@ Cons:
 - Access tokens expire after one hour; Baluard refreshes them automatically.
 
 Current numbers: the [storage quota announcement](https://blog.codeberg.org/new-storage-limits-on-codeberg-what-you-need-to-know.html) on the Codeberg blog, effective May 2025.
+
+## Bitbucket Cloud
+
+Bitbucket Cloud uses OAuth 2.0 browser sign-in on desktop, mobile, and CLI, and accepts a scoped Atlassian API token (`email:token`) as a fallback (including in standalone browser mode).
+
+Pros:
+
+- Free private repositories on Atlassian Cloud for up to 5 users.
+- Browser OAuth 2.0 sign-in with automatic token refresh, plus scoped Atlassian API tokens (`email:token`) when you prefer manual credentials.
+- Fits teams already inside an Atlassian workspace.
+
+Cons:
+
+- Free workspaces share a 1 GB total storage cap (with a 4 GB hard limit per repository on paid plans).
+- Proprietary service owned by Atlassian, with no self-hosted Bitbucket Cloud equivalent for this flow.
+- Access tokens expire after two hours; Baluard refreshes them automatically.
+
+Current numbers: [Repository size limits](https://support.atlassian.com/bitbucket-cloud/docs/reduce-repository-size/#Repository-size-limits) on Atlassian Support.
 
 ## Your own server
 

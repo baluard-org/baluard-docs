@@ -1,6 +1,6 @@
 +++
 title = "Elegir un proveedor de Git"
-description = "Dónde puede vivir una bóveda de Baluard: GitHub, GitLab, Codeberg, tu propio servidor, o ninguno. Límites de tamaño, pros y contras."
+description = "Dónde puede vivir una bóveda de Baluard: GitHub, GitLab, Bitbucket, Codeberg, tu propio servidor, o ninguno. Límites de tamaño, pros y contras."
 weight = 5
 template = "page.html"
 aliases = ["es/introduction/git-providers", "es/introduction/sync/git-providers"]
@@ -8,7 +8,7 @@ aliases = ["es/introduction/git-providers", "es/introduction/sync/git-providers"
 [extra]
 +++
 
-Una bóveda de Baluard es un repositorio git, y la sincronización envía ese repositorio al servidor que elijas. Cada servidor tiene sus propias reglas sobre cuánto puedes almacenar. Esta página compara los tres proveedores a los que Baluard se conecta de serie, más las opciones que no necesitan ninguna cuenta.
+Una bóveda de Baluard es un repositorio git, y la sincronización envía ese repositorio al servidor que elijas. Cada servidor tiene sus propias reglas sobre cuánto puedes almacenar. Esta página compara los cuatro proveedores a los que Baluard se conecta de serie, más las opciones que no necesitan ninguna cuenta.
 
 Tu proveedor solo ve texto cifrado, así que ninguno de los límites siguientes expone lo que guardas. Las diferencias están en las cuotas, la seguridad de la cuenta y la propiedad. Lo que puede ver tu proveedor está cubierto en [Sincronizar tu bóveda](@/sync/syncing-your-vault.es.md#que-puede-ver-tu-proveedor).
 
@@ -18,6 +18,7 @@ Tu proveedor solo ve texto cifrado, así que ninguno de los límites siguientes 
 |-----------|--------------------------------------|-------|--------------|
 | GitHub | Sin límite obligatorio en el repositorio; archivos individuales bloqueados por encima de 100 MB, 2 GB por push | Gratis | No |
 | GitLab.com | 10 GiB por proyecto en el nivel gratuito, repositorio más LFS | Gratis | Sí (self-managed) |
+| Bitbucket Cloud | 1 GB de almacenamiento total por espacio en el nivel gratuito; límite rígido de 4 GB por repo | Gratis (hasta 5 usuarios) | No |
 | Codeberg | 100 MiB en total para repositorios privados; 750 MiB de almacenamiento git en los demás casos | Gratis, financiado por donaciones | Sí (Forgejo) |
 | Tu propio servidor | Tu disco | Ninguno | Lo es |
 | Unidad USB, o sin sincronización | Tu disco | Ninguno | No aplica |
@@ -75,6 +76,24 @@ Contras:
 - Los tokens de acceso caducan a la hora; Baluard los renueva automáticamente.
 
 Números actuales: el [anuncio de las cuotas de almacenamiento](https://blog.codeberg.org/new-storage-limits-on-codeberg-what-you-need-to-know.html) en el blog de Codeberg, vigente desde mayo de 2025.
+
+## Bitbucket Cloud
+
+Bitbucket Cloud usa inicio de sesión OAuth 2.0 en el navegador en escritorio, móvil y CLI, y acepta un token API de Atlassian con ámbitos (`email:token`) como alternativa (incluido el modo autónomo de la extensión).
+
+Pros:
+
+- Repositorios privados gratis en Atlassian Cloud para hasta 5 usuarios.
+- Inicio de sesión OAuth 2.0 en el navegador con renovación automática de tokens, más tokens API de Atlassian (`email:token`) si prefieres credenciales manuales.
+- Encaja bien si ya trabajas dentro de un espacio de Atlassian.
+
+Contras:
+
+- Los espacios gratuitos comparten un límite total de 1 GB (con un límite rígido de 4 GB por repositorio en planes de pago).
+- Servicio propietario de Atlassian, sin equivalente autoalojado de Bitbucket Cloud para este flujo.
+- Los tokens de acceso caducan a las dos horas; Baluard los renueva automáticamente.
+
+Números actuales: [Repository size limits](https://support.atlassian.com/bitbucket-cloud/docs/reduce-repository-size/#Repository-size-limits) en Atlassian Support.
 
 ## Tu propio servidor
 
