@@ -1,6 +1,6 @@
 +++
 title = "The macOS Gatekeeper warning"
-description = "Why macOS says it cannot verify Baluard, and how to open it anyway."
+description = "Baluard is signed and notarized, so Gatekeeper opens it directly. What to do if you still see a warning."
 weight = 3
 aliases = ["introduction/macos-gatekeeper", "introduction/install/macos-gatekeeper"]
 template = "page.html"
@@ -8,53 +8,28 @@ template = "page.html"
 [extra]
 +++
 
-## What you see
+## What changed
 
-The first time you open Baluard on macOS, Gatekeeper stops it. The exact wording varies with the macOS version, but the message is one of these:
+Baluard's macOS app is signed with a Developer ID certificate and notarized by Apple. Notarization means Apple scanned a copy of the app for malware and approved it. The download also carries a stapled ticket, so the check works even offline.
 
-> "Baluard" cannot be opened because it is from an unidentified developer.
+This means Gatekeeper opens Baluard like any app from the App Store: double-click the app in Applications and it starts. No warning, no settings detour, no Terminal commands.
 
-> "Baluard" cannot be opened because Apple cannot check it for malicious software.
+## If you still see a warning
 
-macOS may also say the app "is damaged and can't be opened". All of these mean the same thing, described below.
+A Gatekeeper warning on a fresh Baluard download means the file did not come from the official release page. Download `Baluard-macos-aarch64.zip` from the [GitHub releases](https://github.com/baluard-org/baluard/releases/latest) or [baluard.app](https://baluard.app), unzip it, and drag Baluard to Applications.
 
-## Why it happens
-
-The Baluard macOS build is signed with an ad-hoc signature and is not notarized. Notarization means Apple scanned a copy of the app for known malware and approved it; it requires a paid Apple Developer account, and the macOS build lists this as a known gap.
-
-So the warning is not a report of a virus. It is Apple saying "I have not looked at this app yet." Small and open-source projects ship unnotarized builds for exactly this reason.
-
-## Open Baluard anyway
-
-Since macOS 15 Sequoia, the old right-click and Open trick no longer works. The confirmation lives in System Settings:
-
-1. Try to open Baluard from Applications. In the warning dialog, click **Done**. Do not click Move to Trash.
-2. Open **System Settings**, go to **Privacy & Security**, and scroll down to the **Security** area. Next to "Baluard was blocked to protect your Mac", click **Open Anyway**.
-3. Confirm with your password, then click **Open Anyway** one more time in the final dialog.
-4. Baluard opens. macOS remembers the choice, so from now on it opens like any other app.
-
-The **Open Anyway** button appears for about an hour after the blocked attempt. If it is not there, try to open Baluard once more and go back to step 2.
-
-When you install a newer Baluard version later, macOS may ask again. The steps are the same.
-
-## From the Terminal instead
-
-If you prefer the Terminal, one command does the same as the steps above. macOS marks every downloaded file as quarantined, and that mark is what triggers the check:
-
-```bash
-xattr -dr com.apple.quarantine "/Applications/Baluard.app"
-```
+The warning can also appear if you still have an app from a release published before notarization. Install the current release over it, or remove the old copy and download again. macOS remembers your choice per app version, so once a notarized Baluard is in place, no further steps are needed.
 
 ## Check the download first
 
-The warning is your only check on an app Apple has not reviewed, so use it before you click Open Anyway. Every release publishes a `SHA256SUMS` file, and that file is signed with Baluard's minisign key.
+Verification stays good practice even for a notarized app. Every release publishes a `SHA256SUMS` file, and that file is signed with Baluard's minisign key.
 
 Verify the zip you downloaded against it:
 
 ```bash
-shasum -a 256 ~/Downloads/Baluard-macos-aarch64-non-notarized.zip
+shasum -a 256 ~/Downloads/Baluard-macos-aarch64.zip
 ```
 
-Compare the output with the `Baluard-macos-aarch64-non-notarized.zip` line in `SHA256SUMS` from the same release page. If they match, the file you have is the file we published. The manual minisign steps for verifying the list itself are in [Installation](@/install/installation.md), and they work the same way on macOS.
+Compare the output with the `Baluard-macos-aarch64.zip` line in `SHA256SUMS` from the same release page. If they match, the file you have is the file we published. The manual minisign steps for verifying the list itself are in [Installation](@/install/installation.md), and they work the same way on macOS.
 
 Then the usual rules: download only from the official [GitHub releases](https://github.com/baluard-org/baluard/releases/latest) or [baluard.app](https://baluard.app), never from a mirror or a link someone sent you. Baluard is open source under GPL-3.0-or-later, so the code you run is the code you can read.

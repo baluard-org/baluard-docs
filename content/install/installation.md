@@ -62,7 +62,7 @@ Pacman verifies the database and package signatures against the imported release
 
 ## Direct download
 
-Signed release artifacts are on the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest): the AppImage for Linux, `Baluard-amd64-setup.exe` for Windows (plus `Baluard-amd64-portable.zip` if you prefer a no-installer copy), and `Baluard-macos-aarch64-non-notarized.zip` for macOS (Apple Silicon; unzip and drag to Applications).
+Signed release artifacts are on the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest): the AppImage for Linux, `Baluard-amd64-setup.exe` for Windows (plus `Baluard-amd64-portable.zip` if you prefer a no-installer copy), and `Baluard-macos-aarch64.zip` for macOS (Apple Silicon; signed and notarized by Apple, so it opens without a Gatekeeper warning; unzip and drag to Applications).
 
 On Windows, Defender SmartScreen shows a "Windows protected your PC" warning because the installer is unsigned. See [The Windows SmartScreen warning](@/install/windows-smartscreen.md).
 
@@ -85,12 +85,12 @@ Notes:
 - Pinning a version with `@x.y.z` does not resolve. mise prepends `v` to release tags and Baluard tags carry no prefix. Use `mise upgrade` to move between releases.
 - Newly published releases stay hidden behind mise's supply-chain freshness window for a while before `mise upgrade` offers them.
 
-## Command-line only (manual tarball)
+## Command-line only (manual zip archive)
 
-Download the archive and the signed checksums from the [latest release](https://github.com/baluard-org/baluard/releases/latest) (`Baluard-cli-amd64.tar.gz` for Linux, `Baluard-cli-darwin-arm64.tar.gz` for Apple Silicon, `Baluard-cli-windows-x86_64.tar.gz` for Windows).
+Download the archive and the signed checksums from the [latest release](https://github.com/baluard-org/baluard/releases/latest). The only CLI archive is `Baluard-cli-amd64.zip` (Linux x86_64; it carries both `baluard` and `baluard-daemon`).
 
 ```bash
-curl -LO https://github.com/baluard-org/baluard/releases/latest/download/Baluard-cli-amd64.tar.gz
+curl -LO https://github.com/baluard-org/baluard/releases/latest/download/Baluard-cli-amd64.zip
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/updater.pub
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/SHA256SUMS
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/SHA256SUMS.sig
@@ -99,7 +99,7 @@ minisign -V -p updater.pub -x SHA256SUMS.minisig -m SHA256SUMS
 sha256sum -c SHA256SUMS
 ```
 
-`sha256sum -c` reports one failing line for the desktop artifacts you did not download; the CLI archive line must pass. Extract the archive: `baluard` and `baluard-daemon` land side by side. Put them on your `PATH`.
+`sha256sum -c` reports one failing line for the desktop artifacts you did not download; the CLI archive line must pass. Extract the archive (`unzip Baluard-cli-amd64.zip`): `baluard` and `baluard-daemon` land side by side. Put them on your `PATH`.
 
 ## Keeping the CLI current
 

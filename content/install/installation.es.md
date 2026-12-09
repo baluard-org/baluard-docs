@@ -62,7 +62,7 @@ Pacman verifica las firmas de la base de datos y del paquete contra la clave de 
 
 ## Descarga directa
 
-Los artefactos firmados están en la [página de releases de GitHub](https://github.com/baluard-org/baluard/releases/latest): el AppImage para Linux, `Baluard-amd64-setup.exe` para Windows (más `Baluard-amd64-portable.zip` si prefieres una copia sin instalador) y `Baluard-macos-aarch64-non-notarized.zip` para macOS (Apple Silicon; descomprime y arrastra a Aplicaciones).
+Los artefactos firmados están en la [página de releases de GitHub](https://github.com/baluard-org/baluard/releases/latest): el AppImage para Linux, `Baluard-amd64-setup.exe` para Windows (más `Baluard-amd64-portable.zip` si prefieres una copia sin instalador) y `Baluard-macos-aarch64.zip` para macOS (Apple Silicon; firmada y notarizada por Apple, así que se abre sin aviso de Gatekeeper; descomprime y arrastra a Aplicaciones).
 
 En Windows, Defender SmartScreen muestra el aviso "Windows protegió tu PC" porque el instalador no está firmado. Consulta [El aviso de SmartScreen en Windows](@/install/windows-smartscreen.es.md).
 
@@ -85,12 +85,12 @@ Notas:
 - Fijar una versión con `@x.y.z` no funciona. mise antepone `v` a las etiquetas de versión y Baluard usa etiquetas sin prefijo. Usa `mise upgrade` para moverte entre versiones.
 - Las versiones recién publicadas permanecen ocultas tras la ventana de frescura de cadena de suministro de mise durante un tiempo antes de que `mise upgrade` las ofrezca.
 
-## Solo línea de comandos (tarball manual)
+## Solo línea de comandos (archivo zip manual)
 
-Descarga el archivo y las sumas de verificación firmadas desde la [última versión](https://github.com/baluard-org/baluard/releases/latest) (`Baluard-cli-amd64.tar.gz` para Linux, `Baluard-cli-darwin-arm64.tar.gz` para Apple Silicon, `Baluard-cli-windows-x86_64.tar.gz` para Windows).
+Descarga el archivo y las sumas de verificación firmadas desde la [última versión](https://github.com/baluard-org/baluard/releases/latest). El único archivo de la CLI es `Baluard-cli-amd64.zip` (Linux x86_64; lleva `baluard` y `baluard-daemon` juntos).
 
 ```bash
-curl -LO https://github.com/baluard-org/baluard/releases/latest/download/Baluard-cli-amd64.tar.gz
+curl -LO https://github.com/baluard-org/baluard/releases/latest/download/Baluard-cli-amd64.zip
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/updater.pub
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/SHA256SUMS
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/SHA256SUMS.sig
@@ -99,7 +99,7 @@ minisign -V -p updater.pub -x SHA256SUMS.minisig -m SHA256SUMS
 sha256sum -c SHA256SUMS
 ```
 
-`sha256sum -c` reporta una línea fallida por cada artefacto de escritorio que no descargaste; la línea del archivo de la CLI debe pasar. Extrae el archivo: `baluard` y `baluard-daemon` quedan juntos en la misma carpeta. Ponlos en tu `PATH`.
+`sha256sum -c` reporta una línea fallida por cada artefacto de escritorio que no descargaste; la línea del archivo de la CLI debe pasar. Extrae el archivo (`unzip Baluard-cli-amd64.zip`): `baluard` y `baluard-daemon` quedan juntos en la misma carpeta. Ponlos en tu `PATH`.
 
 ## Mantener la CLI al día
 
