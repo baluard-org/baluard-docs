@@ -96,10 +96,11 @@ El relay cierra las conexiones con códigos de cierre WebSocket, y cada cierre s
 |--------|-------------|
 | 1008 | La sala ya tiene sus dos dispositivos, o se alcanzó un límite de salas. |
 | 1002 | Llegó un marco de texto (no cifrado). |
-| 1009 | Llegó un marco sobre el límite de 64 KiB. |
 | 1001 | El otro dispositivo se fue o dejó de responder. |
-| 4001 | Sin tráfico durante 120 segundos, o la conexión se rompió. |
+| 4001 | Sin tráfico durante 120 segundos, el par nunca se completó en 120 segundos, o la conexión se rompió. |
 | 4002 | La sesión superó las 24 horas. |
+
+Un marco sobre el límite de 64 KiB nunca recibe código de cierre: el decodificador WebSocket lo rechaza en el límite y la conexión simplemente termina. Los dispositivos lo tratan como cualquier otro cierre.
 
 Las salas expiran solas. No hay panel de administración ni nada que limpiar.
 

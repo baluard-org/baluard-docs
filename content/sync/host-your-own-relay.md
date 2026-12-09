@@ -96,10 +96,11 @@ The relay closes connections with WebSocket close codes, and every close means o
 |------|---------|
 | 1008 | The room already has its two devices, or a room limit was hit. |
 | 1002 | A non-encrypted (text) frame arrived. |
-| 1009 | A frame over the 64 KiB cap arrived. |
 | 1001 | The other device left or stopped responding. |
-| 4001 | No traffic for 120 seconds, or the connection broke. |
+| 4001 | No traffic for 120 seconds, the pair never completed within 120 seconds, or the connection broke. |
 | 4002 | The session passed 24 hours. |
+
+A frame over the 64 KiB cap never gets a close code: the WebSocket decoder rejects it at the boundary and the connection simply ends. Devices treat that like any other close.
 
 Rooms expire by themselves. There is no admin surface and nothing to clean up.
 
