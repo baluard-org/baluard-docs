@@ -56,6 +56,8 @@ WantedBy=default.target
 
 Then: `systemctl --user enable --now baluard-relay`.
 
+A user unit starts at login. For a headless box that must run before you log in, run `loginctl enable-linger <your-user>` once.
+
 ## Put TLS in front
 
 Devices connect with HTTPS WebSocket URLs, so the relay needs a TLS front. Two setups cover most homes.
@@ -71,6 +73,8 @@ relay.example.com {
 ```
 
 Point the site at your relay address, reload Caddy, and your devices can use `wss://relay.example.com/p/...` addresses.
+
+Caddy sets `X-Forwarded-For` to the client address, so add `--trust-proxy` to the relay if the per-address room limits matter to you. This matters more than it sounds: without it, every visitor shares the one proxy address and its room budget.
 
 ### Tailscale Funnel
 
@@ -90,11 +94,13 @@ The relay closes connections with WebSocket close codes, and every close means o
 
 | Code | Meaning |
 |------|---------|
-| 1008 | The room already has its two devices. |
+| 1008 | The room already has its two devices, or a room limit was hit. |
 | 1002 | A non-encrypted (text) frame arrived. |
 | 1009 | A frame over the 64 KiB cap arrived. |
-| 1001 | The other device left. |
-| 4001 | No traffic for 120 seconds. |
+| 1001 | The other device left or stopped responding. |
+| 4001 | No traffic for 120 seconds, or the connection broke. |
 | 4002 | The session passed 24 hours. |
 
 Rooms expire by themselves. There is no admin surface and nothing to clean up.
+
+If you would rather not publish the counters, hide `/stats` at your proxy. With Caddy, a `@stats path /stats` matcher that answers `403` before the reverse proxy does it.

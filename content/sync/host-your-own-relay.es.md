@@ -56,6 +56,8 @@ WantedBy=default.target
 
 Después: `systemctl --user enable --now baluard-relay`.
 
+Una unidad de usuario arranca al iniciar sesión. Para una máquina sin pantalla que deba correr antes de tu inicio de sesión, ejecuta `loginctl enable-linger <tu-usuario>` una vez.
+
 ## Pon TLS delante
 
 Los dispositivos se conectan con URLs WebSocket HTTPS, así que el relay necesita TLS delante. Dos configuraciones cubren la mayoría de los casos.
@@ -71,6 +73,8 @@ relay.example.com {
 ```
 
 Apunta el sitio a la dirección de tu relay, recarga Caddy, y tus dispositivos pueden usar direcciones `wss://relay.example.com/p/...`.
+
+Caddy fija `X-Forwarded-For` a la dirección del cliente, así que añade `--trust-proxy` al relay si los límites de salas por dirección te importan. Importa más de lo que parece: sin ello, todos los visitantes comparten la única dirección del proxy y su presupuesto de salas.
 
 ### Tailscale Funnel
 
@@ -90,11 +94,13 @@ El relay cierra las conexiones con códigos de cierre WebSocket, y cada cierre s
 
 | Código | Significado |
 |--------|-------------|
-| 1008 | La sala ya tiene sus dos dispositivos. |
+| 1008 | La sala ya tiene sus dos dispositivos, o se alcanzó un límite de salas. |
 | 1002 | Llegó un marco de texto (no cifrado). |
 | 1009 | Llegó un marco sobre el límite de 64 KiB. |
-| 1001 | El otro dispositivo se fue. |
-| 4001 | Sin tráfico durante 120 segundos. |
+| 1001 | El otro dispositivo se fue o dejó de responder. |
+| 4001 | Sin tráfico durante 120 segundos, o la conexión se rompió. |
 | 4002 | La sesión superó las 24 horas. |
 
 Las salas expiran solas. No hay panel de administración ni nada que limpiar.
+
+Si prefieres no publicar los contadores, esconde `/stats` en tu proxy. Con Caddy, un matcher `@stats path /stats` que responda `403` antes del reverse proxy lo resuelve.
