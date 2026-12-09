@@ -16,3 +16,4 @@ Tu bóveda se sincroniza como un repositorio git. La copia puede vivir en almace
 4. [Elegir un proveedor de Git](@/sync/git-providers.es.md): GitHub, GitLab, Codeberg o tu propio servidor; límites de tamaño, pros y contras.
 5. [Autenticación de dos factores (2FA) y tu proveedor de Git](@/sync/provider-2fa.es.md): por qué la 2FA vive en el proveedor y no dentro de tu bóveda.
 6. [El agente SSH](@/sync/ssh-agent.es.md): deja que la terminal y git firmen con las claves SSH de tu bóveda; configuración para Linux y macOS.
+7. [Aloja tu propio relay](@/sync/host-your-own-relay.es.md): ejecuta el ayudante de sincronización entre pares en tu propia máquina, detrás de tu propio TLS.

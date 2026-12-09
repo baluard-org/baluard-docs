@@ -16,3 +16,4 @@ Your vault syncs as a git repository. The copy can live on storage you choose: G
 4. [Choosing a git provider](@/sync/git-providers.md): GitHub, GitLab, Codeberg, or your own server; size limits, pros, and cons.
 5. [Two-factor authentication (2FA) and your git provider](@/sync/provider-2fa.md): why 2FA lives on the provider instead of inside your vault.
 6. [The SSH agent](@/sync/ssh-agent.md): let terminal tools and git sign with your vault's SSH keys; setup for Linux and macOS.
+7. [Host your own relay](@/sync/host-your-own-relay.md): run the peer-to-peer helper on your own machine, behind your own TLS.
