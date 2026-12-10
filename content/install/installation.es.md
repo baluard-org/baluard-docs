@@ -66,7 +66,7 @@ Los artefactos firmados están en la [página de releases de GitHub](https://git
 
 En Windows, Defender SmartScreen muestra el aviso "Windows protegió tu PC" porque el instalador no está firmado. Consulta [El aviso de SmartScreen en Windows](@/install/windows-smartscreen.es.md).
 
-En macOS, Gatekeeper bloquea el primer arranque porque la compilación no está notarizada. Consulta [El aviso de Gatekeeper en macOS](@/install/macos-gatekeeper.es.md).
+En macOS la descarga está notarizada, así que el primer arranque no necesita pasos extra. Consulta [Primer arranque en macOS](@/install/macos-gatekeeper.es.md).
 
 En Linux, el AppImage no necesita instalador, pero sí FUSE para arrancar, y no se agrega solo al menú de aplicaciones. Consulta [El AppImage de Linux](@/install/linux-appimage.es.md).
 
