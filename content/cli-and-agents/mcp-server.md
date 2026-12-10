@@ -14,7 +14,7 @@ Baluard can act as a Model Context Protocol (MCP) server so coding tools such as
 You can connect an MCP client in either of two ways:
 
 1. **Stdio transport (`baluard mcp serve`):** Your coding tool spawns `baluard mcp serve` as a subprocess. On the first call, `baluard-daemon` identifies the parent process and asks you to approve the volatile session (60-second wait). Pass `--vault <slug>` to pin the session to a specific vault instead of the active vault.
-2. **Local HTTP endpoint (paired in Desktop):** The desktop app runs a local HTTP MCP server (default port `17990`, endpoint `http://127.0.0.1:17990/mcp`). Pair an agent in **Settings -> Agents -> MCP agents** to get a one-time Bearer token and a ready-to-paste user-level JSON snippet. See [MCP agents in the desktop app](@/vault/mcp-agents.md).
+2. **Local HTTP endpoint (paired in Desktop):** The desktop app runs a local HTTP MCP server (default port `17990`, endpoint `http://127.0.0.1:17990/mcp`). Pair an agent in **Settings -> Agents -> MCP agents** to get a one-time Bearer token and a ready-to-paste user-level JSON snippet. See [MCP agents in the desktop app](@/cli-and-agents/mcp-agents.md).
 
 ## Configure `baluard mcp serve` (stdio)
 

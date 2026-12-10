@@ -1,7 +1,8 @@
 +++
 title = "MCP agents in the desktop app"
 description = "Pair coding agents in Settings -> Agents -> MCP agents, approve or auto-approve reads, and revoke tokens."
-weight = 15
+weight = 8
+aliases = ["vault/mcp-agents"]
 template = "page.html"
 
 [extra]

@@ -1,7 +1,8 @@
 +++
 title = "Agentes MCP en la app de escritorio"
 description = "Vincula agentes de código en Ajustes -> Agentes -> Agentes MCP, aprueba o autoaprueba lecturas y revoca tokens."
-weight = 15
+weight = 8
+aliases = ["es/vault/mcp-agents"]
 template = "page.html"
 
 [extra]

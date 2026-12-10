@@ -14,7 +14,7 @@ Baluard puede funcionar como servidor del Protocolo de Contexto de Modelo (MCP) 
 Puedes conectar un cliente MCP de cualquiera de estas dos maneras:
 
 1. **Transporte stdio (`baluard mcp serve`):** Tu herramienta de código lanza `baluard mcp serve` como subproceso. En la primera llamada, `baluard-daemon` identifica al proceso padre y te pide aprobar la sesión volátil (espera máxima de 60 segundos). Pasa `--vault <slug>` para fijar la sesión a una bóveda específica en lugar de la activa.
-2. **Punto de acceso HTTP local (vinculado en Escritorio):** La app de escritorio levanta un servidor MCP HTTP local (puerto por defecto `17990`, ruta `http://127.0.0.1:17990/mcp`). Vincula un agente en **Ajustes -> Agentes -> Agentes MCP** para obtener un token Bearer de un solo uso y un fragmento JSON listo para pegar en tu configuración de usuario. Consulta [Agentes MCP en la app de escritorio](@/vault/mcp-agents.es.md).
+2. **Punto de acceso HTTP local (vinculado en Escritorio):** La app de escritorio levanta un servidor MCP HTTP local (puerto por defecto `17990`, ruta `http://127.0.0.1:17990/mcp`). Vincula un agente en **Ajustes -> Agentes -> Agentes MCP** para obtener un token Bearer de un solo uso y un fragmento JSON listo para pegar en tu configuración de usuario. Consulta [Agentes MCP en la app de escritorio](@/cli-and-agents/mcp-agents.es.md).
 
 ## Configurar `baluard mcp serve` (stdio)
 

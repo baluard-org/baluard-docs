@@ -21,8 +21,7 @@ Everything in Baluard lives in one encrypted vault file tree that only your devi
 9. [Quick unlock and hardware protection](@/vault/quick-unlock-and-hardware-protection.md): unlock with biometrics or a PIN, or guard your vault with a security chip or hardware key.
 10. [Device management](@/vault/device-management.md): enroll additional devices and revoke lost or stolen ones.
 11. [Exporting and offline backups](@/vault/exporting-and-backups.md): create encrypted `.bldbak` backups or export vault data.
-12. [MCP agents in the desktop app](@/vault/mcp-agents.md): pair coding agents in Settings, manage approvals, and revoke tokens.
-13. [Everyday vault tools](@/vault/everyday-vault-tools.md): multi-vault switching, entry types, password generator, and security check.
-14. [Scheduled backups on Unraid](@/vault/unraid-backup-server.md): run the baluard-unraid container on your NAS to snapshot your vaults to a share on a schedule.
-15. [Migrate to another password manager](@/vault/migrate-from-a-backup.md): turn a backup zip into a plaintext export with the `backup-extract` command.
-16. [Ciphers and post-quantum security](@/vault/ciphers-and-post-quantum-security.md): encryption algorithms, hybrid post-quantum protection, and safe SSH key choices.
+12. [Everyday vault tools](@/vault/everyday-vault-tools.md): multi-vault switching, entry types, password generator, and security check.
+13. [Scheduled backups on Unraid](@/vault/unraid-backup-server.md): run the baluard-unraid container on your NAS to snapshot your vaults to a share on a schedule.
+14. [Migrate to another password manager](@/vault/migrate-from-a-backup.md): turn a backup zip into a plaintext export with the `backup-extract` command.
+15. [Ciphers and post-quantum security](@/vault/ciphers-and-post-quantum-security.md): encryption algorithms, hybrid post-quantum protection, and safe SSH key choices.
