@@ -1,14 +1,40 @@
 +++
-title = "Connect the CLI to an existing vault"
-description = "First run of the Baluard CLI: start the daemon, connect a git provider, clone your vault, enroll the machine, and set up the SSH agent."
+title = "The CLI"
+description = "Install and update the Baluard CLI, then run it for the first time: start the daemon, connect a git provider, clone your vault, enroll the machine, and set up the SSH agent."
 weight = 9
 template = "page.html"
-aliases = ["introduction/connect-existing-vault", "introduction/install/connect-existing-vault"]
+aliases = ["install/connect-existing-vault", "introduction/connect-existing-vault", "introduction/install/connect-existing-vault"]
 
 [extra]
 +++
 
-This page walks the first run of the `baluard` CLI on a new machine against a vault that already exists on a git provider. Note: if you use the desktop or mobile app, you can approve a new device from an already-enrolled device without typing your 24-word phrase (see [Device management](@/vault/device-management.md)). For the CLI, you need three things before you start: the CLI installed, your master password, and the 24-word recovery phrase of the vault.
+The `baluard` CLI manages your vault from the terminal and serves your SSH keys to git and other tools. This page installs the CLI, then walks its first run on a new machine against a vault that already exists on a git provider.
+
+Note: if you use the desktop or mobile app, you can approve a new device from an already-enrolled device without typing your 24-word phrase (see [Device management](@/vault/device-management.md)). For this flow you need two things before you start: your master password and the 24-word recovery phrase of the vault.
+
+## Install the CLI
+
+The CLI ships for Linux (amd64) and macOS (Apple Silicon). One command downloads it, verifies it, and installs it:
+
+```bash
+curl -fsSL https://baluard.app/install.sh | bash
+```
+
+The script installs `baluard` and `baluard-daemon` into `~/.local/bin`. When the CLI already lives somewhere else on your machine, the script updates it in place instead. Downloads are checked against the release checksums. If a `baluard-daemon` systemd user service is running, the script tells you to restart it so it picks up the new binary.
+
+To update later, run the same command again. The CLI can also update itself:
+
+```bash
+baluard self-update
+```
+
+CLI installs from before 0.18.0 must run the install command once before `self-update` works: older installs target an archive name that no longer ships.
+
+To pin a specific version instead of the latest release:
+
+```bash
+curl -fsSL https://baluard.app/install.sh | bash -s -- 0.18.0
+```
 
 ## Start the daemon
 

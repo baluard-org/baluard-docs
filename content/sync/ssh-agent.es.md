@@ -40,7 +40,7 @@ baluard ssh serve
 baluard ssh install
 ```
 
-`status` imprime la ruta del endpoint y las líneas exactas de `SSH_AUTH_SOCK` e `IdentityAgent` para esta máquina. `serve` arranca el daemon bajo demanda. `install` escribe una unidad de usuario de systemd opcional para que el daemon arranque al inicio. El recorrido completo de primera vez, incluido cómo apuntar una máquina nueva a una bóveda existente, está en [Conecta la CLI a una bóveda existente](@/install/connect-existing-vault.es.md).
+`status` imprime la ruta del endpoint y las líneas exactas de `SSH_AUTH_SOCK` e `IdentityAgent` para esta máquina. `serve` arranca el daemon bajo demanda. `install` escribe una unidad de usuario de systemd opcional para que el daemon arranque al inicio. El recorrido completo de primera vez, incluido cómo apuntar una máquina nueva a una bóveda existente, está en [La CLI](@/install/cli.es.md).
 
 ## Apunta tus herramientas al agente
 

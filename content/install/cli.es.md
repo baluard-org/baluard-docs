@@ -1,14 +1,40 @@
 +++
-title = "Conecta la CLI a una bóveda existente"
-description = "Primera vez con la CLI de Baluard: arranca el daemon, conecta un proveedor git, clona tu bóveda, inscribe la máquina y deja listo el agente SSH."
+title = "La CLI"
+description = "Instala y actualiza la CLI de Baluard, y recorre su primera vez: arranca el daemon, conecta un proveedor git, clona tu bóveda, inscribe la máquina y deja listo el agente SSH."
 weight = 9
 template = "page.html"
-aliases = ["es/introduction/connect-existing-vault", "es/introduction/install/connect-existing-vault"]
+aliases = ["es/install/connect-existing-vault", "es/introduction/connect-existing-vault", "es/introduction/install/connect-existing-vault"]
 
 [extra]
 +++
 
-Esta página recorre la primera vez con la CLI de `baluard` en una máquina nueva contra una bóveda que ya vive en un proveedor git. Nota: si usas la app de escritorio o móvil, puedes aprobar un dispositivo nuevo desde otro dispositivo ya inscrito sin escribir tus 24 palabras (consulta [Gestión de dispositivos](@/vault/device-management.es.md)). Para la CLI necesitas tres cosas antes de empezar: la CLI instalada, tu contraseña maestra y la frase de recuperación de 24 palabras de la bóveda.
+La CLI de `baluard` maneja tu bóveda desde la terminal y comparte tus claves SSH con git y otras herramientas. Esta página instala la CLI y recorre su primera vez en una máquina nueva contra una bóveda que ya vive en un proveedor git.
+
+Nota: si usas la app de escritorio o móvil, puedes aprobar un dispositivo nuevo desde otro dispositivo ya inscrito sin escribir tus 24 palabras (consulta [Gestión de dispositivos](@/vault/device-management.es.md)). Para este recorrido necesitas dos cosas antes de empezar: tu contraseña maestra y la frase de recuperación de 24 palabras de la bóveda.
+
+## Instala la CLI
+
+La CLI existe para Linux (amd64) y macOS (Apple Silicon). Un comando la descarga, la verifica y la instala:
+
+```bash
+curl -fsSL https://baluard.app/install.sh | bash
+```
+
+El script instala `baluard` y `baluard-daemon` en `~/.local/bin`. Cuando la CLI ya vive en otro lugar de tu máquina, el script la actualiza donde está. Las descargas se verifican contra las sumas de la versión. Si un servicio de usuario de systemd `baluard-daemon` está corriendo, el script te pide reiniciarlo para que use el binario nuevo.
+
+Para actualizar más adelante, corre el mismo comando otra vez. La CLI también puede actualizarse sola:
+
+```bash
+baluard self-update
+```
+
+Las instalaciones de la CLI anteriores a 0.18.0 deben correr el comando de instalación una vez antes de que `self-update` funcione: las instalaciones viejas apuntan a un nombre de archivo que ya no se publica.
+
+Para fijar una versión concreta en lugar de la última:
+
+```bash
+curl -fsSL https://baluard.app/install.sh | bash -s -- 0.18.0
+```
 
 ## Arranca el daemon
 

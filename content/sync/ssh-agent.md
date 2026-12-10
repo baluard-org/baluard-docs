@@ -40,7 +40,7 @@ baluard ssh serve
 baluard ssh install
 ```
 
-`status` prints the endpoint path and the exact `SSH_AUTH_SOCK` and `IdentityAgent` lines for this machine. `serve` starts the daemon on demand. `install` writes an opt-in systemd user unit so the daemon starts at boot. The full first-run walk-through, including pointing a new machine at an existing vault, is on [Connect the CLI to an existing vault](@/install/connect-existing-vault.md).
+`status` prints the endpoint path and the exact `SSH_AUTH_SOCK` and `IdentityAgent` lines for this machine. `serve` starts the daemon on demand. `install` writes an opt-in systemd user unit so the daemon starts at boot. The full first-run walk-through, including pointing a new machine at an existing vault, is on [The CLI](@/install/cli.md).
 
 ## Point your tools at the agent
 
