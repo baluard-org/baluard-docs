@@ -62,7 +62,7 @@ Pacman verifica las firmas de la base de datos y del paquete contra la clave de 
 
 ## Descarga directa
 
-Los artefactos firmados están en la [página de releases de GitHub](https://github.com/baluard-org/baluard/releases/latest): el AppImage para Linux, `Baluard-amd64-setup.exe` para Windows (más `Baluard-amd64-portable.zip` si prefieres una copia sin instalador) y `Baluard-macos-aarch64.zip` para macOS (Apple Silicon; firmada y notarizada por Apple, así que se abre sin aviso de Gatekeeper; descomprime y arrastra a Aplicaciones).
+Los artefactos firmados están en la [página de releases de GitHub](https://github.com/baluard-org/baluard/releases/latest): el AppImage para Linux, `Baluard-amd64-setup.exe` para Windows (más `Baluard-amd64-portable.zip` si prefieres una copia sin instalador) y `Baluard-arm64.dmg` para macOS (Apple Silicon; firmado y notarizado por Apple, así que se abre sin aviso de Gatekeeper; abre el DMG y arrastra Baluard a Aplicaciones).
 
 En Windows, Defender SmartScreen muestra el aviso "Windows protegió tu PC" porque el instalador no está firmado. Consulta [El aviso de SmartScreen en Windows](@/install/windows-smartscreen.es.md).
 

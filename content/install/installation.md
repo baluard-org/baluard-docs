@@ -62,7 +62,7 @@ Pacman verifies the database and package signatures against the imported release
 
 ## Direct download
 
-Signed release artifacts are on the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest): the AppImage for Linux, `Baluard-amd64-setup.exe` for Windows (plus `Baluard-amd64-portable.zip` if you prefer a no-installer copy), and `Baluard-macos-aarch64.zip` for macOS (Apple Silicon; signed and notarized by Apple, so it opens without a Gatekeeper warning; unzip and drag to Applications).
+Signed release artifacts are on the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest): the AppImage for Linux, `Baluard-amd64-setup.exe` for Windows (plus `Baluard-amd64-portable.zip` if you prefer a no-installer copy), and `Baluard-arm64.dmg` for macOS (Apple Silicon; signed and notarized by Apple, so it opens without a Gatekeeper warning; open the DMG and drag Baluard to Applications).
 
 On Windows, Defender SmartScreen shows a "Windows protected your PC" warning because the installer is unsigned. See [The Windows SmartScreen warning](@/install/windows-smartscreen.md).
 

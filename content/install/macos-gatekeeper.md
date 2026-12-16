@@ -18,13 +18,13 @@ Install like any App Store app: unzip the download, drag Baluard to Applications
 
 Verification stays good practice even for a notarized app. Every release publishes a `SHA256SUMS` file, and that file is signed with Baluard's minisign key.
 
-Verify the zip you downloaded against it:
+Verify the dmg you downloaded against it:
 
 ```bash
-shasum -a 256 ~/Downloads/Baluard-macos-aarch64.zip
+shasum -a 256 ~/Downloads/Baluard-arm64.dmg
 ```
 
-Compare the output with the `Baluard-macos-aarch64.zip` line in `SHA256SUMS` from the same release page. If they match, the file you have is the file we published. The manual minisign steps for verifying the list itself are in [Installation](@/install/installation.md), and they work the same way on macOS.
+Compare the output with the `Baluard-arm64.dmg` line in `SHA256SUMS` from the same release page. If they match, the file you have is the file we published. The manual minisign steps for verifying the list itself are in [Installation](@/install/installation.md), and they work the same way on macOS.
 
 Then the usual rules: download only from the official [GitHub releases](https://github.com/baluard-org/baluard/releases/latest) or [baluard.app](https://baluard.app), never from a mirror or a link someone sent you. Baluard is open source under GPL-3.0-or-later, so the code you run is the code you can read.
 

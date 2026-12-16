@@ -18,13 +18,13 @@ Instálala como cualquier aplicación de la App Store: descomprime la descarga, 
 
 Verificar sigue siendo una buena práctica incluso con una aplicación notarizada. Cada release publica un archivo `SHA256SUMS`, y ese archivo está firmado con la clave minisign de Baluard.
 
-Verifica el zip que descargaste contra él:
+Verifica el dmg que descargaste contra él:
 
 ```bash
-shasum -a 256 ~/Downloads/Baluard-macos-aarch64.zip
+shasum -a 256 ~/Downloads/Baluard-arm64.dmg
 ```
 
-Compara la salida con la línea `Baluard-macos-aarch64.zip` del archivo `SHA256SUMS` de la misma página de la versión. Si coinciden, el archivo que tienes es el que publicamos. Los pasos manuales de minisign para verificar la lista están en [Instalación](@/install/installation.es.md), y funcionan igual en macOS.
+Compara la salida con la línea `Baluard-arm64.dmg` del archivo `SHA256SUMS` de la misma página de la versión. Si coinciden, el archivo que tienes es el que publicamos. Los pasos manuales de minisign para verificar la lista están en [Instalación](@/install/installation.es.md), y funcionan igual en macOS.
 
 Luego las reglas de siempre: descarga solo de las [releases de GitHub](https://github.com/baluard-org/baluard/releases/latest) o [baluard.app](https://baluard.app) oficiales, nunca de un espejo o un enlace que te envió alguien. Baluard es código abierto bajo GPL-3.0-or-later, así que el código que ejecutas es el código que puedes leer.
 
