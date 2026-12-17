@@ -21,7 +21,6 @@ Agents: the CLI and the MCP server expose vault operations to automation. Start 
 - [Connect the CLI to an existing vault](https://docs.baluard.app/install/connect-existing-vault/): attach the CLI to a vault you already sync
 - [Android app and mobile autofill](https://docs.baluard.app/install/android/): install the Android app and enable autofill
 - [The Linux AppImage](https://docs.baluard.app/install/linux-appimage/): run and trust the AppImage build
-- [The macOS Gatekeeper warning](https://docs.baluard.app/install/macos-gatekeeper/): open the app past Gatekeeper
 - [The Windows SmartScreen warning](https://docs.baluard.app/install/windows-smartscreen/): run the installer past SmartScreen
 
 ## Shared Spaces

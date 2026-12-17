@@ -66,7 +66,7 @@ Signed release artifacts are on the [GitHub releases page](https://github.com/ba
 
 On Windows, Defender SmartScreen shows a "Windows protected your PC" warning because the installer is unsigned. See [The Windows SmartScreen warning](@/install/windows-smartscreen.md).
 
-On macOS the download is notarized, so the first launch needs no extra steps. See [macOS first launch](@/install/macos-gatekeeper.md).
+On macOS the download is notarized, so the first launch needs no extra steps. To verify the dmg before opening it, compare `shasum -a 256 Baluard-arm64.dmg` with its line in `SHA256SUMS` from the same release page.
 
 On Linux, the AppImage needs no installer, but it does need FUSE to start, and it does not add itself to your app menu. See [The Linux AppImage](@/install/linux-appimage.md).
 
