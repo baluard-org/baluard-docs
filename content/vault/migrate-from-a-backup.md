@@ -48,4 +48,4 @@ The output folder holds your passwords in readable form. After importing elsewhe
 - The extract is fully offline. No account, no sync, no server contact of any kind.
 - The command never enrolls the machine as a vault device and never writes to the backup, so using it on a backup of a vault you do not own leaves no trace anywhere.
 - The output folder and every file in it are created readable only by your user (mode 0700/0600).
-- The `backup-extract` command ships in the next Baluard release; the rest of this page describes it as it will behave there.
+- `baluard backup-extract` is available since Baluard 0.9.6.

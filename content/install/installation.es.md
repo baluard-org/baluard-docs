@@ -8,16 +8,16 @@ aliases = ["es/introduction/installation", "es/introduction/install/installation
 [extra]
 +++
 
-Baluard está en beta activa en escritorio (Linux, Windows y macOS), Android (Google Play y F-Droid) y extensiones de navegador (Chrome y Firefox). Consulta la [página de lanzamientos en GitHub](https://github.com/baluard-org/baluard/releases/latest) para ver la última versión.
+Baluard está en beta activa en escritorio (Linux, Windows y macOS), Android (Google Play y F-Droid), iOS (App Store) y extensiones de navegador (Chrome y Firefox). Consulta la [página de lanzamientos en GitHub](https://github.com/baluard-org/baluard/releases/latest) para ver la última versión.
 
 ## Primer inicio
 
 Al abrir Baluard por primera vez, elige uno de dos caminos:
 
-- **Crear una bóveda nueva:** Elige una contraseña maestra, guarda tu [frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md) sin conexión y, si quieres, conecta la sincronización en línea (GitHub, GitLab o Codeberg) para mantener tu bóveda respaldada.
+- **Crear una bóveda nueva:** Elige una contraseña maestra, guarda tu [frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md) sin conexión y, si quieres, conecta la sincronización en línea (GitHub, GitLab, Bitbucket o Codeberg) para mantener tu bóveda respaldada.
 - **Abrir una bóveda en línea:** Inicia sesión en tu proveedor, elige tu bóveda y aprueba la computadora nueva desde un dispositivo ya inscrito (o usa tu frase de 24 palabras si no tienes otro dispositivo cerca). Consulta [Gestión de dispositivos](@/vault/device-management.es.md).
 
-En **Más opciones**, también puedes abrir una carpeta de bóveda que ya esté en tu disco o recuperar una bóveda con tu frase de 24 palabras.
+En **Más opciones** de la pantalla de bienvenida, puedes abrir una carpeta de bóveda que ya esté en tu disco. En la pantalla de inicio de sesión también puedes recuperar una bóveda con tu frase de 24 palabras, unirte a una bóveda compartida o abrir la carta de un kit de Contacto de confianza.
 
 ## Debian y Ubuntu (APT)
 
@@ -87,7 +87,7 @@ Notas:
 
 ## Solo línea de comandos (archivo zip manual)
 
-Descarga el archivo y las sumas de verificación firmadas desde la [última versión](https://github.com/baluard-org/baluard/releases/latest). El único archivo de la CLI es `Baluard-cli-amd64.zip` (Linux x86_64; lleva `baluard` y `baluard-daemon` juntos).
+Descarga el archivo y las sumas de verificación firmadas desde la [última versión](https://github.com/baluard-org/baluard/releases/latest). Los archivos de la CLI son `Baluard-cli-amd64.zip` (Linux x86_64), `Baluard-cli-darwin-arm64.zip` (macOS Apple Silicon) y `Baluard-cli-windows-x86_64.zip` (Windows x86_64). Cada uno lleva `baluard` y `baluard-daemon` juntos.
 
 ```bash
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/Baluard-cli-amd64.zip
@@ -99,7 +99,7 @@ minisign -V -p updater.pub -x SHA256SUMS.minisig -m SHA256SUMS
 sha256sum -c SHA256SUMS
 ```
 
-`sha256sum -c` reporta una línea fallida por cada artefacto de escritorio que no descargaste; la línea del archivo de la CLI debe pasar. Extrae el archivo (`unzip Baluard-cli-amd64.zip`): `baluard` y `baluard-daemon` quedan juntos en la misma carpeta. Ponlos en tu `PATH`.
+`sha256sum -c` reporta líneas fallidas por los artefactos que no descargaste; la línea del archivo de la CLI debe pasar. Usa el nombre de archivo de tu plataforma (`Baluard-cli-amd64.zip`, `Baluard-cli-darwin-arm64.zip` o `Baluard-cli-windows-x86_64.zip`). Extráelo (`unzip Baluard-cli-amd64.zip`): `baluard` y `baluard-daemon` quedan juntos en la misma carpeta. Ponlos en tu `PATH`.
 
 ## Mantener la CLI al día
 

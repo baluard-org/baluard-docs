@@ -30,6 +30,8 @@ En tu otro dispositivo, conéctate a la misma carpeta (ver la CLI más abajo, o 
 
 Abre Ajustes y busca la tarjeta "Sincronizar con una carpeta", luego pulsa **Elegir carpeta**. Android muestra su selector de carpetas del sistema: elige la carpeta que tu app de sincronización mantiene al día, o una carpeta de la propia app de sincronización. En iOS, elige una carpeta de iCloud Drive o de la app Archivos. Baluard copia los datos git entre la carpeta compartida y una copia de trabajo interna, así que la bóveda sigue funcionando aunque el servicio esté en plena transferencia.
 
+En las versiones móviles de Google Play y App Store, la sincronización automática en segundo plano requiere Baluard Supporter. **Sincronizar ahora** manual sigue siendo gratis allí.
+
 ## Configúrala desde la CLI
 
 Apunta una bóveda existente a una carpeta:

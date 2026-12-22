@@ -11,13 +11,13 @@ Forgot your master password? Your 24-word recovery phrase opens the vault again 
 
 ## You need three things
 
-1. **Your 24-word phrase.** The words you wrote down when the vault was created (or the current ones, if you rotated the phrase later). One phrase guards each vault — personal vaults and Spaces alike.
+1. **Your 24-word phrase.** The words you wrote down when the vault was created (or the current ones, if you rotated the phrase later). Personal vaults use the vault recovery phrase; Spaces use their own Space Recovery Kit phrase.
 2. **The vault folder on this device.** Recovery opens the folder that is on disk. Clone the vault from your git provider, or copy it from a backup, so the folder exists here.
 3. **The words are enough.** Recovery works right on the device in your hand: your unlock there is replaced with the new password. It also works on a fresh clone of the vault on a new machine.
 
 ## In the desktop app
 
-1. On the unlock screen, choose **Forgot your master password?** (on the welcome screen, expand **More options** and choose **Recover a vault with your phrase**).
+1. On the unlock screen, choose **Forgot your master password?** (from the welcome screen, choose **Back to login** first).
 2. Pick your vault from the list. If the list is empty, add the vault folder first; the screen offers the folder picker.
 3. Type the 24 words.
 4. Choose a new master password and name the device.

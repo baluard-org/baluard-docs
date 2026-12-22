@@ -7,7 +7,7 @@ template = "page.html"
 [extra]
 +++
 
-Baluard runs natively on Android with local vault encryption, biometric unlock, git and folder sync, passkeys, and system-wide autofill.
+Baluard runs natively on Android with local vault encryption, biometric unlock, git and folder sync, passkeys, and system-wide autofill. Using an iPhone or iPad? See the [iOS app](@/install/ios.md).
 
 ## Install on Android
 
@@ -21,7 +21,7 @@ You can install the Android app from any of three sources:
 
 On first launch, you can create a new vault or bring an existing one onto your phone:
 
-- **Online vault (GitHub, GitLab, or Codeberg):** Sign in to your provider to clone your vault, enter your master password, and tap **Ask another device to approve** to finish enrollment from an already-enrolled desktop or phone (no 24-word phrase needed). If no other device is nearby, expand the 24-word recovery phrase fallback instead.
+- **Online vault (GitHub, GitLab, Bitbucket, or Codeberg):** Sign in to your provider to clone your vault, enter your master password, and tap **Ask another device to approve** to finish enrollment from an already-enrolled desktop or phone (no 24-word phrase needed). If no other device is nearby, expand the 24-word recovery phrase fallback instead.
 - **More options (folder sync, peer-to-peer, or recovery):** Tap **More options** on the welcome screen to pair with a synced folder ([Folder sync](@/sync/folder-sync.md)), sync directly with your desktop ([Peer-to-peer sync](@/sync/peer-to-peer-sync.md)), or recover with a 24-word recovery kit.
 - **Biometric unlock:** After unlocking with your master password, Baluard offers to enable biometric quick unlock so autofill and daily unlocks use your fingerprint or face instead of running the full password derivation every time.
 
@@ -61,12 +61,12 @@ Open **Settings -> Sync** to control how your phone syncs with your remote repos
 - **Sync after every change I make:** Automatically syncs after you add, edit, or delete an entry.
 - **Sync when app returns to foreground:** Refreshes the vault when you switch back to Baluard.
 - **Background sync:** Runs periodic background syncs (every configured number of minutes). This uses more battery, so most users can leave it off.
-- **Sync over Wi-Fi only (advisory):** Avoids automatic syncs on cellular data.
+- **Sync over Wi-Fi only:** Skips automatic syncs on cellular data. Manual **Sync now** still works.
 - **Manual sync and diagnostics:** Tap **Sync now** to run a sync immediately, or open **Vault diagnostics** to inspect last sync time and status.
 
 ### Direct peer-to-peer sync
 
-In **Settings -> Sync**, you can also enable **Direct peer-to-peer sync** to sync directly with your enrolled devices without a cloud account. Copy **This device address**, enter a **Peer device address**, and tap **Sync peer**.
+In **Settings -> Sync**, you can also enable **Direct peer-to-peer sync** to sync directly with your enrolled devices without a cloud account. Copy **This device address**, enter a **Peer device address**, and tap **Sync peer**. On Google Play builds, P2P sync requires Baluard Supporter (9.99 USD per year with a 14-day trial); F-Droid builds are ungated. Shared vaults on Google Play builds also require Baluard Supporter.
 
 > [!WARNING]
 > P2P-only has no off-device backup: losing all enrolled devices loses your vault unless you also pair it with a Git or folder backup.
@@ -75,7 +75,7 @@ In **Settings -> Sync**, you can also enable **Direct peer-to-peer sync** to syn
 
 Shared Spaces work directly on Android so you can join a Space, manage members, and organize shared folders from your phone:
 
-- **Sharing (`Settings -> Sharing -> Manage people`):** View members and their roles (**Owner**, **Admin**, **Member**, **Viewer**). Admins can paste an invite reply or approve/deny **Join requests** (with the out-of-band secret check), handle **Access requests** (granting read or edit access), and issue reset codes.
-- **Shared folders (`Settings -> Shared folders -> Manage folders`):** Create, rename, or delete shared folders, and publish or clear the **Ask catalog** so members see folder names when requesting access.
-- **Space policy (`Settings -> Space`):** Admins can configure **Who may invite members** (Admins + owner or Owner only), **Let viewers export**, **Guest sharing**, and the 24-word **Recovery kit**.
-- **Activity (`Settings -> Activity -> View activity`):** Review items that need attention, recent shared-item activity, and any refused updates on the device.
+- **People (`Settings -> Shared Vaults -> Manage people`):** View members and their roles (**Owner**, **Admin**, **Editor**, **Viewer**). Admins can paste an invite reply or approve/deny **Join requests** (with the out-of-band secret check), handle **Access requests** (granting read or edit access), and issue reset codes.
+- **Shared folders (`Settings -> Shared Vaults -> Shared folders`):** Create, rename, or delete shared folders, and publish or clear the **Ask catalog** so members see folder names when requesting access.
+- **Space policy (`Settings -> Shared Vaults -> Space`):** Admins can configure **Who may invite members** (Admins + owner or Owner only), **Let viewers export**, **Guest sharing**, and the 24-word **Recovery kit**.
+- **Activity (`Settings -> Shared Vaults -> Activity`):** Review items that need attention, recent shared-item activity, and any refused updates on the device.

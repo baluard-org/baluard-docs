@@ -16,7 +16,7 @@ La confidencialidad e integridad de la bóveda dependen de cifrado simétrico, d
 - **Derivación de la contraseña maestra (Argon2id):** Tu contraseña maestra se estira con Argon2id usando constantes fijas de memoria e iteraciones por perfil para derivar una clave de cifrado de claves (KEK) de 256 bits. Esa KEK sella la clave privada de tu dispositivo.
 - **Entradas, carpetas y adjuntos (AES-256-GCM):** Cada entrada, carpeta y adjunto se cifra con AES-256-GCM bajo su propia clave, usando un nonce aleatorio nuevo de 96 bits en cada escritura de datos de entrada. Los datos asociados vinculan cada texto cifrado con su propósito, versión de formato y nivel de relleno para que nadie pueda intercambiar bloques cifrados entre roles.
 - **Clave raíz de la bóveda (512 bits):** Cada bóveda tiene una clave raíz aleatoria de 512 bits que la clave de tu dispositivo desenvuelve en memoria, bloqueada contra volcado a swap.
-- **Sin RSA en la bóveda:** El cifrado de la bóveda, el envoltorio de claves y la firma de commits no usan RSA. RSA aparece solo en los bordes: al verificar certificados de atestación de llaves físicas FIDO y al servir llaves RSA importadas por el usuario en el agente SSH.
+- **Sin RSA en la bóveda:** El cifrado de la bóveda, el envoltorio de claves y la firma de commits no usan RSA. RSA aparece solo en los bordes: al verificar certificados de atestación de llaves físicas FIDO, al servir llaves RSA importadas por el usuario en el agente SSH y al firmar artefactos de release como los APK de Android.
 
 ## Preparación post-cuántica
 

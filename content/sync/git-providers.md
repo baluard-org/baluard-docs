@@ -23,7 +23,7 @@ Your provider only ever sees ciphertext, so none of the limits below expose anyt
 | Your own server | Your disk | None | It is one |
 | USB drive, or no sync | Your disk | None | Not applicable |
 
-A typical vault is a few megabytes, and Baluard caps attachments at 2 MB per file ([Attachments](@/vault/attachments.md)). The limits still matter because they bind the whole repository, history included, and vault history only grows.
+A typical vault is a few megabytes, and Baluard caps attachments at 1.9 MB per file ([Attachments](@/vault/attachments.md)). The limits still matter because they bind the whole repository, history included, and vault history only grows.
 
 ## GitHub
 

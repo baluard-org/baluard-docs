@@ -27,7 +27,7 @@ Las referencias usan `baluard://[bóveda/]entrada/campo`:
 - **Dos segmentos (`baluard://GitHub/password`):** resuelve `entrada` en la bóveda activa por UUID exacto, prefijo hexadecimal único de 4+ caracteres o título sin distinguir mayúsculas.
 - **Tres segmentos (`baluard://work/GitHub/password`):** apunta a una bóveda específica por slug o nombre visible.
 - **Escape:** codifica `/` como `%2F` y `%` como `%25` dentro de un segmento.
-- **Tipos y campos permitidos:** `login`, `secure_note`, `card`, `identity`, `bank_account`, `drivers_license` y `passport` (`username`, `password`, código `totp` en vivo, `notes`, `custom:<nombre>` y campos escalares). Las claves SSH, claves de firma y claves privadas están bloqueadas.
+- **Tipos y campos permitidos:** `login`, `secureNote`, `card`, `identity`, `bankAccount`, `driversLicense` y `passport` (`username`, `password`, código `totp` en vivo, `notes`, `custom:<nombre>` y campos escalares). Las claves SSH, claves de firma y claves privadas están bloqueadas.
 
 Si un título o prefijo coincide con varias entradas, el CLI sale con código `2` y lista los IDs candidatos para desambiguar.
 
@@ -89,7 +89,7 @@ baluard agent deny <request_id>
 ```
 
 - **Permisos y auditoría:** Las concesiones aprobadas quedan ligadas al árbol de procesos solicitante y expiran a los 15 minutos. Puedes inspeccionar o revocar permisos activos con `baluard agent list` y `baluard agent revoke`.
-- **Aprobación automática acotada:** Para omitir avisos temporalmente en este dispositivo (5 minutos por defecto si omites `--duration`):
+- **Aprobación automática acotada:** Para omitir avisos temporalmente para la bóveda activa en este dispositivo (5 minutos por defecto si omites `--duration`; al activarla pide tu contraseña maestra):
 
 ```bash
 baluard agent auto-approve --on

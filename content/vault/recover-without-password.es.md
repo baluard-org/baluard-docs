@@ -11,13 +11,13 @@ template = "page.html"
 
 ## Necesitas tres cosas
 
-1. **Tu frase de 24 palabras.** Las palabras que anotaste cuando creaste la bóveda (o las actuales, si rotaste la frase después). Una frase protege cada bóveda, tanto personales como espacios compartidos.
+1. **Tu frase de 24 palabras.** Las palabras que anotaste cuando creaste la bóveda (o las actuales, si rotaste la frase después). Las bóvedas personales usan la frase de recuperación de la bóveda; los Espacios usan su propia frase del Kit de recuperación del Espacio.
 2. **La carpeta de la bóveda en este dispositivo.** La recuperación abre la carpeta que está en disco. Clona la bóveda desde tu proveedor git o cópiala desde una copia de seguridad para que la carpeta exista aquí.
 3. **Las palabras bastan.** La recuperación funciona en el dispositivo que tienes en la mano: tu acceso allí se reemplaza por la nueva contraseña. También funciona sobre un clon nuevo de la bóveda en otra máquina.
 
 ## En la app de escritorio
 
-1. En la pantalla de desbloqueo, elige **¿Olvidaste tu contraseña maestra?** (en la pantalla de bienvenida, despliega **Más opciones** y elige **Recuperar una bóveda con tu frase**).
+1. En la pantalla de desbloqueo, elige **¿Olvidaste tu contraseña maestra?** (desde la pantalla de bienvenida, elige primero **Volver al inicio de sesión**).
 2. Elige tu bóveda de la lista. Si la lista está vacía, añade primero la carpeta de la bóveda; la pantalla ofrece el selector de carpetas.
 3. Escribe las 24 palabras.
 4. Elige una nueva contraseña maestra y ponle nombre al dispositivo.

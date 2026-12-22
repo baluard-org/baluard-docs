@@ -1,6 +1,6 @@
 +++
 title = "Attachments"
-description = "How file attachments are stored, the 2 MB per-file limit, and how reclaiming space works."
+description = "How file attachments are stored, the 1.9 MB per-file limit, and how reclaiming space works."
 weight = 5
 template = "page.html"
 aliases = ["introduction/attachments", "introduction/vault/attachments"]
@@ -12,7 +12,7 @@ Entries can carry files: a PDF export of a recovery sheet, a scanned document, a
 
 ## The size limit
 
-A file can be at most 2 MB, and the app accepts files up to 1.9 MB. The reason is storage buckets: every file is stored in a padded slot so the true length stays hidden, and 2 MB is the largest slot. A file that is a few kilobytes long uses a small slot; anything over 250 KB uses the largest one. The limit is hard, and there is no setting to raise it.
+A file can be at most 1.9 MB (1,900,000 bytes), and the app refuses larger files. The reason is storage buckets: every file is stored in a padded slot so the true length stays hidden, and the largest 2 MB slot holds the envelope with room to spare. A file that is a few kilobytes long uses a small slot; anything over 250 KB uses the largest one. The limit is hard, and there is no setting to raise it.
 
 If you need something bigger, keep the file outside Baluard and store a note pointing to where it lives. A password manager is the wrong place for large documents anyway: every device that unlocks the vault must be able to download and decrypt what the vault contains.
 

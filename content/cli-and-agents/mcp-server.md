@@ -52,7 +52,7 @@ The MCP server exposes three read-only tools:
 
 | Tool | Purpose | Approval |
 |------|---------|----------|
-| `search_items` | Search entries by name or username (`query`, max 20 results). Returns IDs, names, usernames, and site URIs without secrets. | Allowed once the session is active |
+| `search_items` | Search entries by name, username, or site URI (`query`, max 20 results). Returns IDs, names, usernames, and site URIs without secrets. | Allowed once the session is active |
 | `get_login` | Read username, password, and custom fields for one `item_id` (never returns TOTP seeds). | Requires your approval per read |
 | `get_totp` | Read the current two-factor code for one `item_id`. | Requires your approval per read |
 

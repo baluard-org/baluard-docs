@@ -50,7 +50,7 @@ If you store the 24 words in a separate app locked with Face ID, Touch ID, or cl
 
 - **Write by hand instead of printing:** Network printers and operating system print spoolers can cache printed pages. If you use Baluard's TXT or PDF download option, print it offline, then delete the file and empty your trash immediately. Never leave that unencrypted file in Downloads, Desktop, or a cloud-synced folder.
 - **Write the words in exact English lowercase order:** Even if you use Baluard in another language, recovery words are always English. Complete the **Prove you wrote it down** check at vault creation, and re-read your written copy against the screen before sealing it.
-- **Label each copy by vault, without the password:** Each vault (including Spaces) has its own 24-word phrase. Write the vault name on the paper or sleeve so you do not mix phrases up, but never write your master password on the same sheet.
+- **Label each copy by vault, without the password:** Each vault has its own 24-word phrase; Family Spaces and any Space with a recovery kit enabled have a separate Space Recovery Kit phrase. Write the vault name on the paper or sleeve so you do not mix phrases up, but never write your master password on the same sheet.
 - **Use two full copies, not a 12+12 split:** Never write words 1 to 12 in one place and words 13 to 24 in another. That naive split has zero redundancy: if either half is lost or destroyed, recovery is permanently impossible. Keep full copies in two locations you control or trust. Two copies double the places someone could find them, and a tamper-evident sleeve only warns you after the fact.
 - **Plan for heirs without sharing the words:** Do not hand your 24-word phrase to family members for inheritance. Use [Legacy Contact](@/vault/legacy-contact.md) to give a trusted person a read-only kit that opens only after you stop unlocking your vault.
 - **Watch out for scams:** Nobody from Baluard will ever ask for your 24 words. Never type them into a website, form, chat, AI assistant, or support ticket.
@@ -59,7 +59,7 @@ If you store the 24 words in a separate app locked with Face ID, Touch ID, or cl
 
 If a tamper-evident seal is broken, a copy goes missing, or you suspect someone saw your words:
 
-1. Open **Settings** and run **Replace phrase** right away. The old 24 words stop working for future recovery immediately.
+1. Open **Settings -> General & Security** and click **Replace phrase** under **Recovery phrase** right away. The old 24 words stop working for future recovery immediately.
 2. Check your [Device management](@/vault/device-management.md) list and revoke any device you do not recognize. Replacing the phrase does not automatically remove devices that were already enrolled.
 3. Change your master password if you think it may also be exposed.
 4. Write down and store the new 24 words following the steps above.

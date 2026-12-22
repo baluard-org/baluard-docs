@@ -8,16 +8,16 @@ aliases = ["introduction/installation", "introduction/install/installation"]
 [extra]
 +++
 
-Baluard is in active beta across desktop (Linux, Windows, and macOS), Android (Google Play and F-Droid), and browser extensions (Chrome and Firefox). See the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest) for the latest release.
+Baluard is in active beta across desktop (Linux, Windows, and macOS), Android (Google Play and F-Droid), iOS (App Store), and browser extensions (Chrome and Firefox). See the [GitHub releases page](https://github.com/baluard-org/baluard/releases/latest) for the latest release.
 
 ## First launch
 
 When you open Baluard for the first time, choose one of two paths:
 
-- **Create a new vault:** Pick a master password, save your [24-word recovery phrase](@/vault/recovery-phrase.md) offline, and optionally connect online sync (GitHub, GitLab, or Codeberg) so your vault stays backed up.
+- **Create a new vault:** Pick a master password, save your [24-word recovery phrase](@/vault/recovery-phrase.md) offline, and optionally connect online sync (GitHub, GitLab, Bitbucket, or Codeberg) so your vault stays backed up.
 - **Open an online vault:** Sign in to your provider, pick your vault, and approve the new computer from an already-enrolled device (or use your 24-word phrase if no other device is nearby). See [Device management](@/vault/device-management.md).
 
-Under **More options**, you can also open a vault folder already on disk or recover a vault with your 24-word phrase.
+Under **More options** on the welcome screen, you can open a vault folder already on disk. On the sign-in screen you can also recover a vault with your 24-word phrase, join a shared vault, or open a Legacy Contact kit letter.
 
 ## Debian and Ubuntu (APT)
 
@@ -87,7 +87,7 @@ Notes:
 
 ## Command-line only (manual zip archive)
 
-Download the archive and the signed checksums from the [latest release](https://github.com/baluard-org/baluard/releases/latest). The only CLI archive is `Baluard-cli-amd64.zip` (Linux x86_64; it carries both `baluard` and `baluard-daemon`).
+Download the archive and the signed checksums from the [latest release](https://github.com/baluard-org/baluard/releases/latest). The CLI archives are `Baluard-cli-amd64.zip` (Linux x86_64), `Baluard-cli-darwin-arm64.zip` (macOS Apple Silicon), and `Baluard-cli-windows-x86_64.zip` (Windows x86_64). Each carries both `baluard` and `baluard-daemon`.
 
 ```bash
 curl -LO https://github.com/baluard-org/baluard/releases/latest/download/Baluard-cli-amd64.zip
@@ -99,7 +99,7 @@ minisign -V -p updater.pub -x SHA256SUMS.minisig -m SHA256SUMS
 sha256sum -c SHA256SUMS
 ```
 
-`sha256sum -c` reports one failing line for the desktop artifacts you did not download; the CLI archive line must pass. Extract the archive (`unzip Baluard-cli-amd64.zip`): `baluard` and `baluard-daemon` land side by side. Put them on your `PATH`.
+`sha256sum -c` reports failing lines for the artifacts you did not download; the CLI archive line must pass. Use the archive name for your platform (`Baluard-cli-amd64.zip`, `Baluard-cli-darwin-arm64.zip`, or `Baluard-cli-windows-x86_64.zip`). Extract it (`unzip Baluard-cli-amd64.zip`): `baluard` and `baluard-daemon` land side by side. Put them on your `PATH`.
 
 ## Keeping the CLI current
 

@@ -14,7 +14,7 @@ La imagen y la referencia completa de configuración viven en [github.com/baluar
 ## Qué necesitas
 
 - Un servidor Unraid (el contenedor es amd64).
-- Tu bóveda sincronizada con GitHub, GitLab o Codeberg.
+- Tu bóveda sincronizada con GitHub, GitLab, Bitbucket o Codeberg.
 - Un token de solo lectura que el contenedor pueda usar para clonar. En GitHub, crea un personal access token fine-grained con **Contents: read** sobre los repositorios de las bóvedas. Nada más.
 
 ## Instalar el contenedor
@@ -59,7 +59,7 @@ El contenido de tu bóveda está cifrado en reposo, y por eso `mirror` y `zip` n
 
 Dos advertencias honestas:
 
-- `zip`, `bldbak` y `json` clonan a través del CLI de Baluard, que inscribe la caja de respaldo como dispositivo de la bóveda. La política de confianza de dispositivos de Baluard exige que el dueño invite a la caja primero (`baluard members invite`, la caja la registra, tú la apruebas). Una caja no invitada no puede inscribirse, así que esos formatos fallan en la primera ejecución sin la invitación. `mirror` no tiene ese requisito.
+- `zip`, `bldbak` y `json` clonan a través del CLI de Baluard, que inscribe la caja de respaldo como dispositivo de la bóveda. La política de confianza de dispositivos de Baluard exige que el dueño invite a la caja primero (`baluard member invite`, la caja la registra, tú la apruebas). Una caja no invitada no puede inscribirse, así que esos formatos fallan en la primera ejecución sin la invitación. `mirror` no tiene ese requisito.
 - `bldbak` y `json` necesitan el master password en el archivo de configuración, y la primera ejecución también necesita la [frase de recuperación de 24 palabras](@/vault/recovery-phrase.es.md) una sola vez, para esa inscripción. `json` escribe passwords legibles en el share. Evita este formato salvo que entiendas y aceptes eso.
 
 ## Calendario y retención
@@ -70,7 +70,7 @@ La retención conserva los N snapshots más nuevos por bóveda, 5 por defecto, c
 
 ## Restaurar un snapshot
 
-**Desde un zip:** descomprime en cualquier máquina y abre la carpeta con Baluard (`baluard open <carpeta>`, o desde la app de escritorio). El zip lleva el historial git de la bóveda, así que no se pierde nada.
+**Desde un zip:** descomprime en cualquier máquina y abre la carpeta con Baluard (`baluard vaults add <carpeta>`, o desde la app de escritorio). El zip lleva el historial git de la bóveda, así que no se pierde nada.
 
 **Desde un `.bldbak`:** impórtalo desde **Ajustes -> Respaldo y datos** en la app de escritorio con la backup passphrase, igual que cualquier respaldo cifrado.
 

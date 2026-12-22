@@ -16,6 +16,8 @@ Peer-to-peer sync is the second way to move your vault. Your vault stays a git r
 
 Both devices must be enrolled to the same vault, and both must be running Baluard when you sync. A device that is not enrolled cannot connect even if it learns your address: Baluard checks the device keys of every connection attempt in both directions and refuses strangers.
 
+On Google Play and App Store mobile builds, P2P sync requires Baluard Supporter (9.99 USD per year with a 14-day free trial). The desktop apps, F-Droid build, and CLI carry no feature gates.
+
 ## Turn it on in the desktop app
 
 Open Settings, then the Sync tab, and find the "Direct peer-to-peer sync" card:

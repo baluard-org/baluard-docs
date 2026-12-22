@@ -72,7 +72,7 @@ El puente de escritorio de la extensión se registra automáticamente: los paque
 
 ## Verifica la descarga primero
 
-El AppImage se salta los avisos de instalación de Windows y macOS, así que la suma de verificación de la descarga es tu comprobación principal. Cada versión publica un archivo `SHA256SUMS` firmado con la clave minisign de Baluard:
+El AppImage se salta el aviso de SmartScreen de Windows, así que la suma de verificación de la descarga es tu comprobación principal. Cada versión publica un archivo `SHA256SUMS` firmado con la clave minisign de Baluard:
 
 ```bash
 sha256sum ~/Downloads/Baluard-amd64.AppImage

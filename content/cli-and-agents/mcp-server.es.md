@@ -52,7 +52,7 @@ El servidor MCP expone tres herramientas de solo lectura:
 
 | Herramienta | Propósito | Aprobación |
 |-------------|-----------|------------|
-| `search_items` | Busca entradas por nombre o usuario (`query`, máximo 20 resultados). Devuelve IDs, nombres, usuarios y URIs sin secretos. | Permitida con la sesión activa |
+| `search_items` | Busca entradas por nombre, usuario o URI del sitio (`query`, máximo 20 resultados). Devuelve IDs, nombres, usuarios y URIs sin secretos. | Permitida con la sesión activa |
 | `get_login` | Lee usuario, contraseña y campos personalizados de un `item_id` (nunca devuelve semillas TOTP). | Requiere tu aprobación en cada lectura |
 | `get_totp` | Lee el código de dos factores actual de un `item_id`. | Requiere tu aprobación en cada lectura |
 

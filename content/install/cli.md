@@ -14,7 +14,7 @@ Note: if you use the desktop or mobile app, you can approve a new device from an
 
 ## Install the CLI
 
-The CLI ships for Linux (amd64) and macOS (Apple Silicon). One command downloads it, verifies it, and installs it:
+The install script supports Linux (amd64) and macOS (Apple Silicon). A manual Windows archive is also published. One command downloads, verifies, and installs the CLI:
 
 ```bash
 curl -fsSL https://baluard.app/install.sh | bash
@@ -44,13 +44,13 @@ The CLI talks to a daemon on this machine. The daemon serves the vault sessions 
 baluard ssh serve
 ```
 
-On Linux this launches the daemon as a systemd user service for the session. On macOS and Windows it starts a detached process that logs to the baluard state directory. To make the daemon permanent, install the service instead:
+On Linux this starts a transient systemd user unit for the session. On macOS and Windows it starts a detached process that logs to the baluard state directory. On Linux you can make the daemon permanent with a systemd user unit:
 
 ```bash
 baluard ssh install
 ```
 
-`baluard ssh install` writes and enables a systemd user unit. It starts the daemon now and on every boot. To reverse it, run `baluard ssh uninstall`. You can check the state at any time:
+`baluard ssh install` is Linux only. It writes and enables a systemd user unit, starts the daemon now, and starts it on every boot. To reverse it, run `baluard ssh uninstall`. On macOS and Windows there is no install command; start the desktop app or run `baluard ssh serve` when needed. You can check the state at any time:
 
 ```bash
 baluard ssh status
@@ -64,7 +64,7 @@ The CLI reads the provider account from a one-time connection. The connection us
 baluard provider connect github
 ```
 
-Type the short code shown on screen at github.com/login/device. Confirm with `baluard provider status github`. GitLab and Codeberg work the same way.
+Type the short code shown on screen at github.com/login/device. Confirm with `baluard provider status github`. GitLab, Bitbucket, and Codeberg connect through the browser as well: GitLab shows a short code, while Bitbucket and Codeberg approve in the opened browser tab.
 
 ## Clone your vault
 
@@ -84,7 +84,7 @@ The clone lands under `~/.local/share/baluard/vaults/` with a local name, the sl
 A fresh clone has no key for this machine, so it cannot unlock yet. Enroll it with the recovery phrase:
 
 ```bash
-baluard devices enroll-with-phrase --vault baluard-vault
+baluard device enroll-with-phrase --vault baluard-vault
 ```
 
 Enter the 24 words when asked, then confirm, then enter the master password. Enrollment writes a new device key and seals it with your master password. The vault on your other devices is not touched, and nothing replaces their keys.
@@ -151,4 +151,4 @@ An empty list with an unlocked vault means the switch is off or no key is marked
 
 ## Keep the daemon running
 
-`baluard ssh serve` starts the daemon for this session. After a reboot the daemon is down until something starts it. Run `baluard ssh install` once to start it at every boot, or start it by hand with `baluard ssh serve` when you need it.
+`baluard ssh serve` starts the daemon for this session. After a reboot the daemon is down until something starts it. On Linux run `baluard ssh install` once to start it at every boot. On macOS and Windows start the desktop app or run `baluard ssh serve` when you need it.

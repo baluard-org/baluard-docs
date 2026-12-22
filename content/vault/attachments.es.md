@@ -1,6 +1,6 @@
 +++
 title = "Adjuntos"
-description = "Cómo se guardan los archivos adjuntos, el límite de 2 MB por archivo y cómo funciona liberar espacio."
+description = "Cómo se guardan los archivos adjuntos, el límite de 1,9 MB por archivo y cómo funciona liberar espacio."
 weight = 5
 template = "page.html"
 aliases = ["es/introduction/attachments", "es/introduction/vault/attachments"]
@@ -12,7 +12,7 @@ Las entradas pueden llevar archivos: un PDF con tu hoja de recuperación, un doc
 
 ## El límite de tamaño
 
-Un archivo puede pesar como máximo 2 MB, y la app acepta archivos de hasta 1,9 MB. La razón son los espacios de almacenamiento: cada archivo se guarda en un espacio con relleno para que su longitud real quede oculta, y 2 MB es el espacio más grande. Un archivo de pocos kilobytes usa un espacio pequeño; todo lo que supere los 250 KB usa el espacio más grande. El límite es estricto y no hay ningún ajuste para subirlo.
+Un archivo puede pesar como máximo 1,9 MB (1.900.000 bytes), y la app rechaza los archivos más grandes. La razón son los espacios de almacenamiento: cada archivo se guarda en un espacio con relleno para que su longitud real quede oculta, y el espacio más grande de 2 MB aloja el sobre con margen. Un archivo de pocos kilobytes usa un espacio pequeño; todo lo que supere los 250 KB usa el espacio más grande. El límite es estricto y no hay ningún ajuste para subirlo.
 
 Si necesitas algo más grande, guarda el archivo fuera de Baluard y deja una nota que indique dónde vive. Un gestor de contraseñas no es el lugar adecuado para documentos grandes: cada dispositivo que desbloquea la bóveda debe poder descargar y descifrar lo que esta contiene.
 

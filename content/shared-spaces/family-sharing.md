@@ -42,12 +42,12 @@ On the command line, `baluard init --family` creates a Family Space directly, or
 ## How a Family Space is organized
 
 - **Guardians (Admins):** Adults who manage the Space, invite or remove members, approve member joins, and can access all folders, including guardian-only ones.
-- **Children and other members (Editors or Viewers):** Members who see the **Shared** folder plus any personal folder created for them, without seeing guardian-only items (like household finances or tax logins). Children can also be marked with the **Minor** flag, which prevents them from claiming ownership, using the recovery kit, or approving governance actions.
+- **Children and other members (Editors or Viewers):** Members who see the **Shared** folder plus any personal folder created for them, without seeing guardian-only items (like household finances or tax logins). Children can also be marked with the **Minor** flag, which prevents them from claiming ownership, holding admin rank, or approving governance actions. Keep the recovery kit phrase with the guardians.
 - **Protected `Shared` folder:** Created automatically for everyday household logins so everyone in the family has what they need.
 
 ## Inviting family members and everyday use
 
-1. **Connect sync on the Family Space:** Set up sync with a private repository on your [git provider](@/sync/git-providers.md) (for example, GitHub, GitLab, or Codeberg) and add each family member's account to that repository.
+1. **Connect sync on the Family Space:** Set up sync with a private repository on your [git provider](@/sync/git-providers.md) (for example, GitHub, GitLab, Bitbucket, or Codeberg) and add each family member's account to that repository.
 2. **Have each person set up Baluard:** Every family member creates their own personal vault on their own device with their own master password and unlock method. There is no shared master password to pass around.
 3. **Send an invite code:** Generate a short invite code in Space settings. When a family member enters the code on their device, their join is approved automatically (or by an admin if manual approval is enabled).
 4. **Use merged view:** Once joined, your personal vault and your Family Space appear together in search and autofill, so you do not have to switch vaults back and forth.
@@ -55,8 +55,8 @@ On the command line, `baluard init --family` creates a Family Space directly, or
 ## Lost devices and emergencies
 
 - **Stolen phone or tablet:** An admin can revoke the lost device, replace the member's access, and rotate keys on affected folders so the lost device cannot decrypt future updates.
-- **Space Recovery Kit:** A Family Space has no master password. Instead, the **Space Recovery Kit** generates a dedicated 24-word offline phrase for that Space. Store it safely offline (just like important family papers): emergency recovery requires both this kit phrase and read access to the Space's Git repository.
-- **Reissue after departure:** If a guardian leaves or ownership changes, Baluard automatically reissues the Space Recovery Kit with a new 24-word phrase. The old phrase stops working, so guardians must write down the new one.
+- **Space Recovery Kit:** A Family Space has no shared master password. Instead, the **Space Recovery Kit** generates a dedicated 24-word offline phrase for that Space. Store it safely offline (just like important family papers): emergency recovery requires both this kit phrase and read access to the Space's Git repository.
+- **Reissue after departure:** If a guardian leaves or is demoted, Baluard automatically reissues the Space Recovery Kit with a new 24-word phrase. The old phrase stops working, so guardians must write down the new one.
 
 ## Good to know
 

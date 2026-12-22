@@ -30,7 +30,7 @@ Legacy Contact is available in the **desktop app** and **CLI**. Mobile setup and
 
 ### Prerequisites
 
-- Your vault must be connected to a git provider (**GitHub**, **GitLab**, or **Codeberg**).
+- Your vault must be connected to a git provider (**GitHub**, **GitLab**, **Bitbucket**, or **Codeberg**).
 - Your connected sync account must have **repository admin permission** so Baluard can register a read-only deploy key for your contact. If your token lacks permission, reconnect your sync account first.
 
 ### In the desktop app

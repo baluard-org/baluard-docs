@@ -23,7 +23,7 @@ Tu proveedor solo ve texto cifrado, así que ninguno de los límites siguientes 
 | Tu propio servidor | Tu disco | Ninguno | Lo es |
 | Unidad USB, o sin sincronización | Tu disco | Ninguno | No aplica |
 
-Una bóveda típica ocupa unos pocos megabytes, y Baluard limita los adjuntos a 2 MB por archivo ([Adjuntos](@/vault/attachments.es.md)). Los límites importan igual porque aplican al repositorio completo, historial incluido, y el historial de una bóveda solo crece.
+Una bóveda típica ocupa unos pocos megabytes, y Baluard limita los adjuntos a 1,9 MB por archivo ([Adjuntos](@/vault/attachments.es.md)). Los límites importan igual porque aplican al repositorio completo, historial incluido, y el historial de una bóveda solo crece.
 
 ## GitHub
 

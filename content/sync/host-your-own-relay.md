@@ -17,7 +17,7 @@ A relay can still see connection metadata: who connects, when, and frame sizes. 
 
 ## The easy way: the desktop app
 
-The desktop app can host a relay with one switch. Open Settings and press **Host relay for my devices**. The relay runs while the app runs and listens on `127.0.0.1:6010`. Put your reverse proxy in front of that address to reach it from outside, as shown below.
+The desktop app can host a relay with one switch. Open **Settings -> Sync** and press **Host relay for my devices**. The relay runs while the app runs and listens on `127.0.0.1:6010`. Put your reverse proxy in front of that address to reach it from outside, as shown below.
 
 ## The command line way
 

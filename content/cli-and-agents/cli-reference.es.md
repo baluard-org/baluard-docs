@@ -51,6 +51,8 @@ baluard vaults detach trabajo
 
 Usa `baluard add <tipo>` para `login`, `card`, `secure-note` (alias `note`), `identity`, `ssh-key` (alias `ssh`), `bank-account`, `drivers-license`, `passport` y `json` (JSON crudo):
 
+Las entradas de clave de firma no tienen un subcomando directo en `add`; créalas desde un archivo JSON `CipherInput` con `baluard add json <archivo>`.
+
 ```bash
 baluard add login --name "GitHub" --username "ada" --uri "https://github.com"
 baluard add note --name "Wi-Fi" --notes "Red de invitados"
@@ -103,6 +105,16 @@ Ejecuta un chequeo de contraseñas en la bóveda activa para detectar claves dé
 ```bash
 baluard health
 ```
+
+## Importar y exportar
+
+```bash
+baluard import bw-json bitwarden.json
+baluard import 1password-1pux export.1pux
+baluard export --format baluard --encrypted --generate backup.bldbak
+```
+
+Formatos de importación: `baluard-encrypted`, `baluard`, `bw-json`, `bw-csv`, `chrome-csv`, `firefox-csv`, `lastpass-csv`, `1password-1pux`, `1password-csv` y `keepass-xml`. Formatos de exportación: `baluard` (respaldo completo, predeterminado), `baluard-encrypted` (con `--encrypted`), `bw-json` y `bw-csv`. Para migrar sin conexión desde un zip de respaldo, consulta [Migra a otro gestor de contraseñas](@/vault/migrate-from-a-backup.es.md).
 
 ## Sincronizar desde el CLI
 

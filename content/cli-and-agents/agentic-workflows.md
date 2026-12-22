@@ -27,7 +27,7 @@ References use `baluard://[vault/]item/field`:
 - **Two segments (`baluard://GitHub/password`):** resolves `item` in the active vault by exact UUID, unique 4+ character hex prefix, or case-insensitive title.
 - **Three segments (`baluard://work/GitHub/password`):** targets a specific vault by slug or display name.
 - **Escaping:** encode `/` as `%2F` and `%` as `%25` inside a segment.
-- **Allowed item types and fields:** `login`, `secure_note`, `card`, `identity`, `bank_account`, `drivers_license`, and `passport` (`username`, `password`, `totp` live code, `notes`, `custom:<name>`, and scalar string fields). SSH keys, signing keys, and private key fields are blocked.
+- **Allowed item types and fields:** `login`, `secureNote`, `card`, `identity`, `bankAccount`, `driversLicense`, and `passport` (`username`, `password`, `totp` live code, `notes`, `custom:<name>`, and scalar string fields). SSH keys, signing keys, and private key fields are blocked.
 
 If a title or prefix matches multiple entries, the CLI exits with code `2` and lists the candidate IDs so the caller can disambiguate.
 
@@ -89,7 +89,7 @@ baluard agent deny <request_id>
 ```
 
 - **Grants and audit:** Approved grants are bound to the requesting process tree and expire after 15 minutes. You can inspect or revoke active grants with `baluard agent list` and `baluard agent revoke`.
-- **Time-boxed auto-approval:** To temporarily skip prompts on this device (defaults to 5 minutes when `--duration` is omitted):
+- **Time-boxed auto-approval:** To temporarily skip prompts for the active vault on this device (defaults to 5 minutes when `--duration` is omitted; enabling asks for your master password):
 
 ```bash
 baluard agent auto-approve --on

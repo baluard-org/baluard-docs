@@ -7,7 +7,7 @@ template = "page.html"
 [extra]
 +++
 
-Baluard funciona de forma nativa en Android con cifrado local de la bóveda, desbloqueo biométrico, sincronización por git o carpeta, llaves de acceso y autocompletado en todo el sistema.
+Baluard funciona de forma nativa en Android con cifrado local de la bóveda, desbloqueo biométrico, sincronización por git o carpeta, llaves de acceso y autocompletado en todo el sistema. ¿Usas iPhone o iPad? Consulta la [app de iOS](@/install/ios.es.md).
 
 ## Instalar en Android
 
@@ -21,7 +21,7 @@ Puedes instalar la app de Android desde cualquiera de estas tres fuentes:
 
 Al abrir la app por primera vez, puedes crear una bóveda nueva o traer una existente a tu teléfono:
 
-- **Bóveda en línea (GitHub, GitLab o Codeberg):** Inicia sesión en tu proveedor para clonar tu bóveda, ingresa tu contraseña maestra y toca **Pedir aprobación a otro dispositivo** para completar la inscripción desde una computadora o teléfono ya inscrito (sin necesidad de las 24 palabras). Si no tienes otro dispositivo cerca, despliega la opción alternativa con la frase de recuperación de 24 palabras.
+- **Bóveda en línea (GitHub, GitLab, Bitbucket o Codeberg):** Inicia sesión en tu proveedor para clonar tu bóveda, ingresa tu contraseña maestra y toca **Pedir aprobación a otro dispositivo** para completar la inscripción desde una computadora o teléfono ya inscrito (sin necesidad de las 24 palabras). Si no tienes otro dispositivo cerca, despliega la opción alternativa con la frase de recuperación de 24 palabras.
 - **Más opciones (carpeta sincronizada, entre dispositivos o recuperación):** Toca **Más opciones** en la pantalla de bienvenida para emparejar con una carpeta sincronizada ([Sincronización con una carpeta](@/sync/folder-sync.es.md)), sincronizar directo con tu computadora ([Sincronización entre pares](@/sync/peer-to-peer-sync.es.md)) o recuperar con un kit de 24 palabras.
 - **Desbloqueo biométrico:** Después de desbloquear con tu contraseña maestra, Baluard ofrece activar el desbloqueo rápido biométrico para que el autocompletado y los desbloqueos diarios usen tu huella o rostro sin recalcular la derivación completa de la contraseña cada vez.
 
@@ -61,12 +61,12 @@ Abre **Ajustes -> Sincronización** para controlar cómo se sincroniza tu teléf
 - **Sincronizar después de cada cambio:** Sincroniza automáticamente al crear, editar o eliminar una entrada.
 - **Sincronizar al volver a primer plano:** Actualiza la bóveda cuando vuelves a abrir Baluard.
 - **Sincronización en segundo plano:** Ejecuta sincronizaciones periódicas en segundo plano según el intervalo configurado en minutos. Consume más batería, así que la mayoría de personas no lo necesita.
-- **Sincronizar solo por Wi-Fi (orientativo):** Evita sincronizaciones automáticas usando datos móviles.
+- **Sincronizar solo por Wi-Fi:** Omite las sincronizaciones automáticas con datos móviles. **Sincronizar ahora** manual sigue funcionando.
 - **Sincronización manual y diagnóstico:** Toca **Sincronizar ahora** para sincronizar al instante, o abre **Diagnóstico de bóveda** para ver la hora de última sincronización y su estado.
 
 ### Sincronización directa entre dispositivos
 
-En **Ajustes -> Sincronización**, también puedes activar la **Sincronización directa entre dispositivos** para sincronizar directo con tus dispositivos vinculados sin usar una cuenta en la nube. Copia **Dirección de este dispositivo**, ingresa la **Dirección del dispositivo par** y toca **Sincronizar par**.
+En **Ajustes -> Sincronización**, también puedes activar la **Sincronización directa entre dispositivos** para sincronizar directo con tus dispositivos vinculados sin usar una cuenta en la nube. Copia **Dirección de este dispositivo**, ingresa la **Dirección del dispositivo par** y toca **Sincronizar par**. En las versiones de Google Play, la sincronización P2P requiere Baluard Supporter (9,99 USD al año con 14 días de prueba); las versiones de F-Droid no tienen restricciones. Las bóvedas compartidas en versiones de Google Play también requieren Baluard Supporter.
 
 > [!WARNING]
 > Usar solo sincronización entre dispositivos no deja respaldo fuera de tus equipos: si pierdes todos los dispositivos vinculados pierdes tu bóveda, salvo que también tengas respaldo por Git o carpeta.
@@ -75,7 +75,7 @@ En **Ajustes -> Sincronización**, también puedes activar la **Sincronización 
 
 Los Espacios compartidos funcionan directo en Android para unirte a un Espacio, gestionar miembros y organizar carpetas compartidas desde tu teléfono:
 
-- **Compartir (`Ajustes -> Compartir -> Gestionar personas`):** Consulta los miembros y sus roles (**Propietario**, **Administrador**, **Miembro**, **Lector**). Quienes administran pueden pegar respuestas de invitación o aprobar/rechazar **Solicitudes de ingreso** (con la verificación de secreto por canal externo), resolver **Solicitudes de acceso** (otorgando lectura o edición) y generar códigos de restablecimiento.
-- **Carpetas compartidas (`Ajustes -> Carpetas compartidas -> Gestionar carpetas`):** Crea, renombra o elimina carpetas compartidas, y publica o limpia el catálogo de solicitudes para que los miembros vean los nombres al pedir acceso.
-- **Política del Espacio (`Ajustes -> Espacio`):** Quienes administran pueden definir **Quién puede invitar miembros** (Administradores + propietario o Solo propietario), **Permitir exportar a lectores**, **Compartir con invitados** y el **Kit de recuperación** de 24 palabras.
-- **Actividad (`Ajustes -> Actividad -> Ver actividad`):** Revisa avisos que requieren atención, actividad reciente compartida y actualizaciones rechazadas en el dispositivo.
+- **Personas (`Ajustes -> Bóvedas compartidas -> Gestionar personas`):** Consulta los miembros y sus roles (**Propietario**, **Administrador**, **Editor**, **Lector**). Quienes administran pueden pegar respuestas de invitación o aprobar/rechazar **Solicitudes de ingreso** (con la verificación de secreto por canal externo), resolver **Solicitudes de acceso** (otorgando lectura o edición) y generar códigos de restablecimiento.
+- **Carpetas compartidas (`Ajustes -> Bóvedas compartidas -> Carpetas compartidas`):** Crea, renombra o elimina carpetas compartidas, y publica o limpia el catálogo de solicitudes para que los miembros vean los nombres al pedir acceso.
+- **Política del Espacio (`Ajustes -> Bóvedas compartidas -> Espacio`):** Quienes administran pueden definir **Quién puede invitar miembros** (Administradores + propietario o Solo propietario), **Permitir exportar a lectores**, **Compartir con invitados** y el **Kit de recuperación** de 24 palabras.
+- **Actividad (`Ajustes -> Bóvedas compartidas -> Actividad`):** Revisa avisos que requieren atención, actividad reciente compartida y actualizaciones rechazadas en el dispositivo.

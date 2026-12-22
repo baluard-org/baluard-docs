@@ -30,7 +30,7 @@ Contacto de confianza está disponible en la **app de escritorio** y en la **CLI
 
 ### Requisitos previos
 
-- Tu bóveda debe estar conectada a un proveedor git (**GitHub**, **GitLab** o **Codeberg**).
+- Tu bóveda debe estar conectada a un proveedor git (**GitHub**, **GitLab**, **Bitbucket** o **Codeberg**).
 - Tu cuenta de sincronización conectada debe tener **permisos de administración del repositorio** para que Baluard pueda registrar una clave de solo lectura para tu contacto. Si tu token no tiene permisos suficientes, vuelve a conectar tu cuenta de sincronización primero.
 
 ### En la app de escritorio

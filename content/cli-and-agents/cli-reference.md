@@ -51,6 +51,8 @@ baluard vaults detach work
 
 Use `baluard add <type>` for `login`, `card`, `secure-note` (alias `note`), `identity`, `ssh-key` (alias `ssh`), `bank-account`, `drivers-license`, `passport`, and `json` (raw JSON):
 
+Signing-key entries are not a direct `add` subcommand; create them from a `CipherInput` JSON file with `baluard add json <file>`.
+
 ```bash
 baluard add login --name "GitHub" --username "ada" --uri "https://github.com"
 baluard add note --name "Wi-Fi" --notes "Guest network"
@@ -103,6 +105,16 @@ Run a password health check on the active vault to flag weak, reused, or old pas
 ```bash
 baluard health
 ```
+
+## Import and export
+
+```bash
+baluard import bw-json bitwarden.json
+baluard import 1password-1pux export.1pux
+baluard export --format baluard --encrypted --generate backup.bldbak
+```
+
+Import formats: `baluard-encrypted`, `baluard`, `bw-json`, `bw-csv`, `chrome-csv`, `firefox-csv`, `lastpass-csv`, `1password-1pux`, `1password-csv`, and `keepass-xml`. Export formats: `baluard` (full backup, default), `baluard-encrypted` (with `--encrypted`), `bw-json`, and `bw-csv`. For offline migration from a backup zip, see [Migrate to another password manager](@/vault/migrate-from-a-backup.md).
 
 ## Sync from the CLI
 

@@ -42,12 +42,12 @@ En la línea de comandos, `baluard init --family` crea un Espacio familiar direc
 ## Cómo se organiza un Espacio familiar
 
 - **Tutores (Administradores):** Adultos que administran el Espacio, invitan o retiran miembros, aprueban la incorporación de nuevos miembros y pueden ver todas las carpetas, incluidas las exclusivas para tutores.
-- **Hijos y otros miembros (Editores o Lectores):** Miembros que ven la carpeta **Compartida** (`Shared`) más cualquier carpeta propia creada para ellos, sin ver elementos exclusivos de tutores (como finanzas del hogar o accesos bancarios). A los hijos también se les puede activar la marca de **Menor**, que les impide reclamar la propiedad, usar el kit de recuperación o aprobar acciones de gobierno.
+- **Hijos y otros miembros (Editores o Lectores):** Miembros que ven la carpeta **Compartida** (`Shared`) más cualquier carpeta propia creada para ellos, sin ver elementos exclusivos de tutores (como finanzas del hogar o accesos bancarios). A los hijos también se les puede activar la marca de **Menor**, que les impide reclamar la propiedad, tener rango de administrador o aprobar acciones de gobierno. Guarda la frase del kit de recuperación con los tutores.
 - **Carpeta protegida `Shared`:** Se crea automáticamente para los accesos cotidianos del hogar, de modo que toda la familia tenga lo que necesita.
 
 ## Invitar familiares y uso diario
 
-1. **Conecta la sincronización en el Espacio familiar:** Configura la sincronización con un repositorio privado en tu [proveedor de Git](@/sync/git-providers.es.md) (por ejemplo, GitHub, GitLab o Codeberg) y agrega la cuenta de cada familiar a ese repositorio.
+1. **Conecta la sincronización en el Espacio familiar:** Configura la sincronización con un repositorio privado en tu [proveedor de Git](@/sync/git-providers.es.md) (por ejemplo, GitHub, GitLab, Bitbucket o Codeberg) y agrega la cuenta de cada familiar a ese repositorio.
 2. **Cada persona configura Baluard:** Cada integrante crea su propia bóveda personal en su dispositivo con su propia contraseña maestra y método de desbloqueo. No hace falta compartir ninguna contraseña maestra.
 3. **Envía un código de invitación:** Genera un código corto en la configuración del Espacio. Cuando un familiar introduce el código en su dispositivo, su incorporación se aprueba automáticamente (o por un administrador si está activa la aprobación manual).
 4. **Usa la vista unificada:** Una vez dentro, tu bóveda personal y tu Espacio familiar aparecen juntos en la búsqueda y el autocompletado, así que no hace falta cambiar de bóveda constantemente.
@@ -55,8 +55,8 @@ En la línea de comandos, `baluard init --family` crea un Espacio familiar direc
 ## Dispositivos perdidos y emergencias
 
 - **Teléfono o tableta robados:** Un administrador puede revocar el dispositivo perdido, reemplazar el acceso del miembro y rotar las llaves de las carpetas afectadas para que ese dispositivo no pueda descifrar cambios futuros.
-- **Kit de recuperación del Espacio:** Un Espacio familiar no tiene contraseña maestra. En su lugar, el **Kit de recuperación del Espacio** genera una frase propia de 24 palabras para ese Espacio. Guárdala en un lugar físico seguro (igual que los documentos importantes de la familia): la recuperación de emergencia exige tanto esta frase del kit como acceso de lectura al repositorio Git del Espacio.
-- **Renovación tras una salida:** Si un tutor sale del Espacio o cambia la propiedad, Baluard emite automáticamente un nuevo Kit de recuperación con otra frase de 24 palabras. La frase anterior deja de servir, así que los tutores deben anotar la nueva.
+- **Kit de recuperación del Espacio:** Un Espacio familiar no tiene contraseña maestra compartida. En su lugar, el **Kit de recuperación del Espacio** genera una frase propia de 24 palabras para ese Espacio. Guárdala en un lugar físico seguro (igual que los documentos importantes de la familia): la recuperación de emergencia exige tanto esta frase del kit como acceso de lectura al repositorio Git del Espacio.
+- **Renovación tras una salida:** Si un tutor sale del Espacio o es degradado, Baluard emite automáticamente un nuevo Kit de recuperación con otra frase de 24 palabras. La frase anterior deja de servir, así que los tutores deben anotar la nueva.
 
 ## Ten en cuenta
 

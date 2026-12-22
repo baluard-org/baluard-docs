@@ -17,7 +17,7 @@ Un relay igual puede ver metadatos de conexión: quién se conecta, cuándo y el
 
 ## La forma fácil: la app de escritorio
 
-La app de escritorio puede alojar un relay con un interruptor. Abre Ajustes y pulsa **Host relay for my devices**. El relay funciona mientras la app está abierta y escucha en `127.0.0.1:6010`. Pon tu proxy inverso delante de esa dirección para alcanzarlo desde fuera, como se muestra abajo.
+La app de escritorio puede alojar un relay con un interruptor. Abre **Ajustes -> Sincronización** y pulsa **Alojar relay para mis dispositivos**. El relay funciona mientras la app está abierta y escucha en `127.0.0.1:6010`. Pon tu proxy inverso delante de esa dirección para alcanzarlo desde fuera, como se muestra abajo.
 
 ## La forma por línea de comandos
 

@@ -48,4 +48,4 @@ La carpeta de salida contiene tus contraseñas en forma legible. Después de imp
 - La extracción es totalmente offline. Sin cuenta, sin sync, sin contacto con ningún servidor.
 - El comando nunca inscribe la máquina como dispositivo de la bóveda ni escribe en el respaldo, así que usarlo sobre el respaldo de una bóveda que no te pertenece no deja rastro en ningún lado.
 - La carpeta de salida y cada archivo dentro se crean legibles solo para tu usuario (modo 0700/0600).
-- El comando `backup-extract` llega en el próximo release de Baluard; el resto de esta página lo describe tal como se comportará ahí.
+- `baluard backup-extract` está disponible desde Baluard 0.9.6.

@@ -16,6 +16,8 @@ La sincronización entre pares es la segunda forma de mover tu bóveda. Tu bóve
 
 Ambos dispositivos deben estar vinculados a la misma bóveda, y ambos deben estar ejecutando Baluard cuando sincronices. Un dispositivo que no esté vinculado no puede conectarse aunque conozca tu dirección: Baluard verifica las claves del dispositivo en cada intento de conexión, en ambas direcciones, y rechaza a los desconocidos.
 
+En las versiones móviles de Google Play y App Store, la sincronización P2P requiere Baluard Supporter (9,99 USD al año con 14 días de prueba gratis). Las apps de escritorio, la versión de F-Droid y la CLI no tienen restricciones de funciones.
+
 ## Actívala en la app de escritorio
 
 Abre Ajustes, la pestaña Sincronizar, y busca la tarjeta "Sincronización directa entre dispositivos":

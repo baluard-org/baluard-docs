@@ -16,7 +16,7 @@ Vault confidentiality and integrity rely on symmetric encryption, memory-hard ke
 - **Master password derivation (Argon2id):** Your master password is stretched with Argon2id using fixed, profile-based memory and iteration constants to derive a 256-bit key encryption key (KEK). That KEK seals your device private key.
 - **Entries, folders, and attachments (AES-256-GCM):** Every entry, folder, and attachment is encrypted with AES-256-GCM under its own key, using a fresh 96-bit random nonce on each write of entry data. Associated data binds each ciphertext to its purpose, format version, and padding tier so encrypted blobs cannot be swapped between roles.
 - **Vault root key (512-bit):** Each vault has a 512-bit random root key, unwrapped in memory by your device key and locked against swap.
-- **No RSA in the vault path:** Vault encryption, key wrapping, and commit signing do not use RSA. RSA appears only at the edges: verifying FIDO hardware key attestation certificates and serving user-imported RSA keys in the SSH agent.
+- **No RSA in the vault path:** Vault encryption, key wrapping, and commit signing do not use RSA. RSA appears only at the edges: verifying FIDO hardware key attestation certificates, serving user-imported RSA keys in the SSH agent, and signing release artifacts such as Android APKs.
 
 ## Post-quantum readiness
 

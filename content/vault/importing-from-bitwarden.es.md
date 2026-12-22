@@ -8,9 +8,9 @@ aliases = ["es/introduction/importing-from-bitwarden", "es/introduction/vault/im
 [extra]
 +++
 
-Baluard importa la exportación `.json` en texto plano de Bitwarden: inicios de sesión con URIs y detección de coincidencias, semillas TOTP, notas, tarjetas, identidades, notas seguras, claves SSH, campos personalizados, historial de contraseñas, favoritos y carpetas. Las passkeys llegan como entradas de solo lectura, porque Bitwarden no puede exportar la clave privada de una passkey; regístralas de nuevo con los servicios que las usan.
+Baluard importa la exportación `.json` en texto plano de Bitwarden: inicios de sesión con URIs y detección de coincidencias, semillas TOTP, notas, tarjetas, identidades, notas seguras, claves SSH, campos personalizados, historial de contraseñas, favoritos y carpetas. La exportación JSON de Bitwarden incluye la clave privada de cada passkey cuando la credencial la tiene, y Baluard la importa para que la passkey pueda firmar. Una credencial sin clave privada P-256 utilizable queda de solo lectura y no puede firmar; regístrala de nuevo en el sitio.
 
-Las exportaciones cifradas de Bitwarden (`.json (Encrypted)` y la variante con contraseña del móvil) no sirven. La importación lee solo texto plano. La exportación `.csv` de Bitwarden también se importa (`bw-csv`), pero pierde datos, así que prefiere el `.json`.
+Las exportaciones cifradas de Bitwarden (`.json (Encrypted)` y la variante con contraseña del móvil) no sirven. La importación lee solo texto plano. La exportación `.csv` de Bitwarden también se importa (`bw-csv`), pero pierde datos, así que prefiere el `.json`. El mismo diálogo de importación también acepta Chrome CSV, Firefox CSV, LastPass CSV, 1Password (1PUX o CSV) y KeePass XML.
 
 ## Exportar desde Bitwarden
 
@@ -39,13 +39,13 @@ Desde la misma pantalla de Export, haz una segunda exportación con el formato `
 
 ## Importar a Baluard
 
-La importación vive en la app, no en una terminal. Desbloquea tu bóveda primero y luego:
+La importación está disponible en la app y desde la CLI. Desbloquea tu bóveda primero y luego:
 
-**Escritorio (Windows, macOS, Linux):** abre Ajustes y ve a la pestaña Importación / exportación de datos. En Importar datos de la bóveda, elige Bitwarden JSON en el menú de origen, haz clic en Importar y selecciona el archivo `.json` exportado. Un resumen te dice cuántas entradas se importaron, y aparecen en tu bóveda de inmediato.
+**Escritorio (Windows, macOS, Linux):** abre **Ajustes -> Respaldo y datos**, busca la sección **Importar / Exportar** y en **Importar datos de la bóveda** elige Bitwarden JSON en el menú de origen. Haz clic en Importar y selecciona el archivo `.json` exportado. Un resumen te dice cuántas entradas se importaron, y aparecen en tu bóveda de inmediato.
 
-**Móvil (Android):** abre Ajustes y ve a Datos. Toca Importar entradas, elige Bitwarden JSON y selecciona el archivo exportado.
+**Móvil (Android e iOS):** abre **Ajustes -> Datos**. Toca **Importar entradas**, elige Bitwarden JSON y selecciona el archivo exportado.
 
-La importación mapea inicios de sesión con URIs y detección de coincidencias, semillas TOTP, notas, tarjetas, identidades, notas seguras, claves SSH, campos personalizados, historial de contraseñas, favoritos y carpetas. Las passkeys llegan como entradas de solo lectura, porque Bitwarden no puede exportar la clave privada de una passkey; regístralas de nuevo con los servicios que las usan.
+La importación mapea inicios de sesión con URIs y detección de coincidencias, semillas TOTP, notas, tarjetas, identidades, notas seguras, claves SSH, campos personalizados, historial de contraseñas, favoritos y carpetas. Las passkeys con clave privada exportada llegan listas para firmar; las passkeys solo de metadatos quedan de solo lectura.
 
 ¿Prefieres la terminal? `baluard import bw-json bitwarden.json` contra una bóveda desbloqueada hace lo mismo.
 

@@ -14,7 +14,7 @@ Cuando creas una bóveda nueva en Baluard, la aplicación genera una **frase de 
 
 ## Por qué es tan importante
 
-Baluard no tiene servidores centrales ni cuentas de usuario. Nadie en Baluard puede restablecer tu acceso ni recuperar tus datos por ti. En una instalación nueva, tu frase de 24 palabras vuelve a abrir la bóveda y te deja elegir una **nueva contraseña maestra** sin necesidad de la antigua. Consulta [Recuperar una bóveda sin tu contraseña](@/vault/recover-without-password.md) para ver el proceso paso a paso.
+Baluard no tiene servidores centrales ni cuentas de usuario. Nadie en Baluard puede restablecer tu acceso ni recuperar tus datos por ti. En una instalación nueva, tu frase de 24 palabras vuelve a abrir la bóveda y te deja elegir una **nueva contraseña maestra** sin necesidad de la antigua. Consulta [Recuperar una bóveda sin tu contraseña](@/vault/recover-without-password.es.md) para ver el proceso paso a paso.
 
 La frase abre la bóveda, pero no reemplaza la copia de la bóveda en sí. Seguirás necesitando la carpeta de la bóveda en tu dispositivo (clonada desde tu proveedor git o copiada desde un respaldo) para poder recuperar.
 
@@ -50,17 +50,17 @@ Si guardas las 24 palabras en una app separada protegida con Face ID, Touch ID o
 
 - **Escribe a mano en lugar de imprimir:** Las impresoras de red y las colas de impresión del sistema pueden guardar copias en caché. Si usas la opción de descarga TXT o PDF de Baluard, imprímela sin conexión, borra el archivo y vacía la papelera de inmediato. Nunca dejes ese archivo sin cifrar en Descargas, Escritorio o una carpeta sincronizada con la nube.
 - **Escribe las palabras exactamente en inglés, en minúsculas y en orden:** Aunque uses Baluard en español, las palabras de recuperación siempre están en inglés. Completa la verificación **Demuestra que la escribiste** al crear la bóveda y vuelve a comparar tu copia escrita con la pantalla antes de sellarla.
-- **Etiqueta cada copia con el nombre de la bóveda, sin la contraseña:** Cada bóveda (incluidos los Espacios) tiene su propia frase de 24 palabras. Anota el nombre de la bóveda en el papel o el sobre para no confundir frases, pero nunca escribas tu contraseña maestra en la misma hoja.
+- **Etiqueta cada copia con el nombre de la bóveda, sin la contraseña:** Cada bóveda tiene su propia frase de 24 palabras; los Espacios familiares y cualquier Espacio con kit de recuperación activado tienen una frase del Kit de recuperación del Espacio aparte. Anota el nombre de la bóveda en el papel o el sobre para no confundir frases, pero nunca escribas tu contraseña maestra en la misma hoja.
 - **Usa dos copias completas, no las dividas 12 y 12:** Nunca escribas las palabras 1 a 12 en un sitio y las 13 a 24 en otro. Esa división simple tiene cero redundancia: si una mitad se pierde o se destruye, la recuperación es imposible para siempre. Guarda copias completas en dos lugares que controles o en los que confíes. Tener dos copias duplica los sitios donde alguien podría encontrarlas, y un sobre con sello de seguridad solo te avisa después de que lo abrieron.
-- **Planifica para herederos sin entregar las palabras:** No entregues tu frase de 24 palabras a familiares como herencia. Usa [Contacto de legado](@/vault/legacy-contact.md) para dar a alguien de confianza un kit de solo lectura que se abre únicamente si dejas de desbloquear tu bóveda.
+- **Planifica para herederos sin entregar las palabras:** No entregues tu frase de 24 palabras a familiares como herencia. Usa [Contacto de confianza](@/vault/legacy-contact.es.md) para dar a alguien de confianza un kit de solo lectura que se abre únicamente si dejas de desbloquear tu bóveda.
 - **Cuidado con las estafas:** Nadie de Baluard te pedirá nunca tus 24 palabras. Nunca las escribas en un sitio web, formulario, chat, asistente de IA o ticket de soporte.
 
 ## Si crees que tu frase se filtró
 
 Si un sello de seguridad aparece roto, falta una copia o sospechas que alguien vio tus palabras:
 
-1. Abre **Ajustes** y ejecuta **Reemplazar frase** de inmediato. Las 24 palabras anteriores dejan de servir para futuras recuperaciones al instante.
-2. Revisa tu lista en [Gestión de dispositivos](@/vault/device-management.md) y revoca cualquier dispositivo que no reconozcas. Reemplazar la frase no elimina automáticamente los dispositivos que ya estaban autorizados.
+1. Abre **Ajustes -> General y seguridad** y haz clic en **Reemplazar frase** en **Frase de recuperación** de inmediato. Las 24 palabras anteriores dejan de servir para futuras recuperaciones al instante.
+2. Revisa tu lista en [Gestión de dispositivos](@/vault/device-management.es.md) y revoca cualquier dispositivo que no reconozcas. Reemplazar la frase no elimina automáticamente los dispositivos que ya estaban autorizados.
 3. Cambia tu contraseña maestra si crees que también pudo quedar expuesta.
 4. Escribe y guarda las nuevas 24 palabras siguiendo los pasos anteriores.
 
@@ -70,6 +70,6 @@ No necesitas la frase de 24 palabras en el día a día: tus dispositivos se desb
 
 - Todos tus dispositivos autorizados se pierdan, se rompan o se borren al mismo tiempo.
 - Hayas olvidado tu contraseña maestra y necesites recuperar tu bóveda en un dispositivo.
-- Estés configurando un dispositivo nuevo sin tener otro ya autorizado cerca para aprobarlo (cuando la política de inscripción de tu bóveda permita recuperar con frase; consulta [Gestión de dispositivos](@/vault/device-management.md) para aprobar dispositivos).
+- Estés configurando un dispositivo nuevo sin tener otro ya autorizado cerca para aprobarlo (cuando la política de inscripción de tu bóveda permita recuperar con frase; consulta [Gestión de dispositivos](@/vault/device-management.es.md) para aprobar dispositivos).
 
 Guárdala bien, mantenla fuera de internet y consérvala mientras uses la bóveda.

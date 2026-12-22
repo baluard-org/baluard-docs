@@ -30,6 +30,8 @@ On your other device, connect to the same folder (see the CLI below, or pick the
 
 Open Settings and find the "Sync to a folder" card, then press **Select folder**. Android shows its system folder picker: choose the folder your sync app keeps updated, or a folder of the sync app itself. On iOS, pick a folder from iCloud Drive or the Files app. Baluard copies the git data between the shared folder and an internal working copy, so the vault keeps working even when the sync service is mid-transfer.
 
+On Google Play and App Store mobile builds, automatic background sync requires Baluard Supporter. Manual **Sync now** stays free there.
+
 ## Set it up from the CLI
 
 Point an existing vault at a folder:

@@ -68,11 +68,11 @@ On Fedora Silverblue, openSUSE Aeon, and similar systems, the deb and rpm packag
 
 ## Browser extension
 
-The browser extension is in development. Its desktop bridge registers itself automatically: the deb and rpm packages ship the registration files system-wide, and the AppImage writes them to your browser's user settings on first launch. No manual step is needed in either format.
+The browser extension is available in Chrome and Firefox. Its desktop bridge registers itself automatically: the deb and rpm packages ship the registration files system-wide, and the AppImage writes them to your browser's user settings on first launch. No manual step is needed in either format.
 
 ## Check the download first
 
-The AppImage skips the installer warnings of Windows and macOS, so the download hash is your main check. Every release publishes a `SHA256SUMS` file signed with Baluard's minisign key:
+The AppImage skips the Windows SmartScreen warning, so the download hash is your main check. Every release publishes a `SHA256SUMS` file signed with Baluard's minisign key:
 
 ```bash
 sha256sum ~/Downloads/Baluard-amd64.AppImage

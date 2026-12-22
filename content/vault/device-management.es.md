@@ -40,9 +40,9 @@ Si pierdes, te roban o retiras una laptop o teléfono:
 
 1. Abre **Ajustes -> Dispositivos** en escritorio (o **Ajustes -> Seguridad -> Administrar dispositivos** en móvil) en un dispositivo de confianza.
 2. Haz clic en **Revocar** junto al dispositivo que quieres quitar y confirma. Baluard rota las claves de la bóveda para que el dispositivo revocado no pueda descifrar actualizaciones futuras.
-3. **Rota las credenciales de Git:** Si la bóveda sincroniza por GitHub, GitLab o Codeberg, abre la configuración del repositorio en ese proveedor y elimina la clave de despliegue o token personal (PAT) del dispositivo revocado, luego marca **Ya roté las credenciales de Git** en Baluard.
+3. **Rota las credenciales de Git:** Si la bóveda sincroniza por GitHub, GitLab, Bitbucket o Codeberg, abre la configuración del repositorio en ese proveedor y elimina la clave de despliegue o token personal (PAT) del dispositivo revocado, luego marca **Ya roté las credenciales de Git** en Baluard.
 
-Si la revocación desde escritorio falla, los usuarios avanzados pueden ejecutar `baluard --direct devices revoke <id>` desde la CLI.
+Si la revocación desde escritorio falla, los usuarios avanzados pueden ejecutar `baluard --direct device revoke <id>` desde la CLI.
 
 ## Conviene saber
 

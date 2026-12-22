@@ -14,7 +14,7 @@ Nota: si usas la app de escritorio o móvil, puedes aprobar un dispositivo nuevo
 
 ## Instala la CLI
 
-La CLI existe para Linux (amd64) y macOS (Apple Silicon). Un comando la descarga, la verifica y la instala:
+El script de instalación admite Linux (amd64) y macOS (Apple Silicon). También se publica un archivo manual para Windows. Un comando descarga, verifica e instala la CLI:
 
 ```bash
 curl -fsSL https://baluard.app/install.sh | bash
@@ -44,13 +44,13 @@ La CLI habla con un daemon en esta máquina. El daemon sirve las sesiones de bó
 baluard ssh serve
 ```
 
-En Linux esto lanza el daemon como servicio de usuario de systemd para la sesión. En macOS y Windows arranca un proceso desligado que escribe su log en el directorio de estado de baluard. Para hacerlo permanente, instala el servicio:
+En Linux esto arranca una unidad transitoria de usuario de systemd para la sesión. En macOS y Windows arranca un proceso desligado que escribe su log en el directorio de estado de baluard. En Linux puedes hacer permanente el daemon con una unidad de usuario de systemd:
 
 ```bash
 baluard ssh install
 ```
 
-`baluard ssh install` escribe y activa una unidad de usuario de systemd. Arranca el daemon ahora y en cada inicio. Para revertirlo, corre `baluard ssh uninstall`. Puedes revisar el estado cuando quieras:
+`baluard ssh install` es solo para Linux. Escribe y activa una unidad de usuario de systemd, arranca el daemon ahora y lo arranca en cada inicio. Para revertirlo, corre `baluard ssh uninstall`. En macOS y Windows no hay comando de instalación; abre la app de escritorio o corre `baluard ssh serve` cuando lo necesites. Puedes revisar el estado cuando quieras:
 
 ```bash
 baluard ssh status
@@ -64,7 +64,7 @@ La CLI lee la cuenta del proveedor desde una conexión única. La conexión usa 
 baluard provider connect github
 ```
 
-Escribe el código corto que aparece en pantalla en github.com/login/device. Confirma con `baluard provider status github`. GitLab y Codeberg funcionan igual.
+Escribe el código corto que aparece en pantalla en github.com/login/device. Confirma con `baluard provider status github`. GitLab, Bitbucket y Codeberg también se conectan desde el navegador: GitLab muestra un código corto, mientras que Bitbucket y Codeberg aprueban en la pestaña que se abre.
 
 ## Clona tu bóveda
 
@@ -84,7 +84,7 @@ El clon aterriza en `~/.local/share/baluard/vaults/` con un nombre local, el slu
 Un clon fresco no tiene clave para esta máquina, así que todavía no puede desbloquear. Inscríbela con la frase de recuperación:
 
 ```bash
-baluard devices enroll-with-phrase --vault baluard-vault
+baluard device enroll-with-phrase --vault baluard-vault
 ```
 
 Escribe las 24 palabras cuando las pida, confirma, y escribe la contraseña maestra. La inscripción escribe una nueva clave de dispositivo y la sella con tu contraseña maestra. La bóveda en tus otros dispositivos no se toca, y nada reemplaza sus claves.
@@ -151,4 +151,4 @@ Una lista vacía con la bóveda desbloqueada significa que el interruptor está 
 
 ## Mantén el daemon corriendo
 
-`baluard ssh serve` arranca el daemon para esta sesión. Tras un reinicio el daemon está caído hasta que algo lo arranque. Corre `baluard ssh install` una vez para arrancarlo en cada inicio, o arráncalo a mano con `baluard ssh serve` cuando lo necesites.
+`baluard ssh serve` arranca el daemon para esta sesión. Tras un reinicio el daemon está caído hasta que algo lo arranque. En Linux corre `baluard ssh install` una vez para arrancarlo en cada inicio. En macOS y Windows abre la app de escritorio o corre `baluard ssh serve` cuando lo necesites.

@@ -14,7 +14,7 @@ The image and the full configuration reference live at [github.com/baluard-org/b
 ## What you need
 
 - An Unraid server (the container is amd64).
-- Your vault synced to GitHub, GitLab, or Codeberg.
+- Your vault synced to GitHub, GitLab, Bitbucket, or Codeberg.
 - A read-only token the container can clone with. On GitHub, create a fine-grained personal access token with **Contents: read** on the vault repositories. Nothing more.
 
 ## Install the container
@@ -59,7 +59,7 @@ The content of your vault is encrypted at rest, which is why `mirror` and `zip` 
 
 Two honest warnings:
 
-- `zip`, `bldbak` and `json` clone through the baluard CLI, which enrolls the backup box as a device of the vault. Baluard's device-trust policy requires the vault owner to invite the box first (`baluard members invite`, then the box stages it, then you approve). An uninvited box cannot enroll, so those formats fail on first run without the invite. `mirror` has no such requirement.
+- `zip`, `bldbak` and `json` clone through the baluard CLI, which enrolls the backup box as a device of the vault. Baluard's device-trust policy requires the vault owner to invite the box first (`baluard member invite`, then the box stages it, then you approve). An uninvited box cannot enroll, so those formats fail on first run without the invite. `mirror` has no such requirement.
 - `bldbak` and `json` need the master password in the config file, and the first run also needs the [24-word recovery phrase](@/vault/recovery-phrase.md) once, for that enrollment. `json` writes readable passwords to the share. Avoid `json` unless you understand and accept it.
 
 ## Schedule and retention
@@ -70,7 +70,7 @@ Retention keeps the newest N snapshots per vault, 5 by default, configurable wit
 
 ## Restore a snapshot
 
-**From a zip:** unzip it on any machine and open the folder with Baluard (`baluard open <folder>`, or through the desktop app). The zip carries the vault's git history, so nothing is lost.
+**From a zip:** unzip it on any machine and open the folder with Baluard (`baluard vaults add <folder>`, or through the desktop app). The zip carries the vault's git history, so nothing is lost.
 
 **From a `.bldbak`:** import it through **Settings -> Backup & Data** in the desktop app with the backup passphrase, exactly like any other encrypted backup.
 
